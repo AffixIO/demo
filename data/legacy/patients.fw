@@ -1,0 +1,150 @@
+FW-0001 dischargWardBGH 
+FW-0002 waiting WardUHW 
+FW-0003 transferWardMorr
+FW-0004 home    WardSing
+FW-0005 held    MAU GGH 
+FW-0006 approvedResuWGH 
+FW-0007 declinedOPD BGH 
+FW-0008 in_ed   DiscUHW 
+FW-0009 dischargAE01Morr
+FW-0010 waiting HOMESing
+FW-0011 transferA&E GGH 
+FW-0012 home    WardWGH 
+FW-0013 held    WardBGH 
+FW-0014 approvedWardUHW 
+FW-0015 declinedWardMorr
+FW-0016 in_ed   WardSing
+FW-0017 dischargWardGGH 
+FW-0018 waiting WardWGH 
+FW-0019 transferMAU BGH 
+FW-0020 home    ResuUHW 
+FW-0021 held    OPD Morr
+FW-0022 approvedDiscSing
+FW-0023 declinedAE01GGH 
+FW-0024 in_ed   HOMEWGH 
+FW-0025 dischargA&E BGH 
+FW-0026 waiting WardUHW 
+FW-0027 transferWardMorr
+FW-0028 home    WardSing
+FW-0029 held    WardGGH 
+FW-0030 approvedWardWGH 
+FW-0031 declinedWardBGH 
+FW-0032 in_ed   WardUHW 
+FW-0033 dischargMAU Morr
+FW-0034 waiting ResuSing
+FW-0035 transferOPD GGH 
+FW-0036 home    DiscWGH 
+FW-0037 held    AE01BGH 
+FW-0038 approvedHOMEUHW 
+FW-0039 declinedA&E Morr
+FW-0040 in_ed   WardSing
+FW-0041 dischargWardGGH 
+FW-0042 waiting WardWGH 
+FW-0043 transferWardBGH 
+FW-0044 home    WardUHW 
+FW-0045 held    WardMorr
+FW-0046 approvedWardSing
+FW-0047 declinedMAU GGH 
+FW-0048 in_ed   ResuWGH 
+FW-0049 dischargOPD BGH 
+FW-0050 waiting DiscUHW 
+FW-0051 transferAE01Morr
+FW-0052 home    HOMESing
+FW-0053 held    A&E GGH 
+FW-0054 approvedWardWGH 
+FW-0055 declinedWardBGH 
+FW-0056 in_ed   WardUHW 
+FW-0057 dischargWardMorr
+FW-0058 waiting WardSing
+FW-0059 transferWardGGH 
+FW-0060 home    WardWGH 
+FW-0061 held    MAU BGH 
+FW-0062 approvedResuUHW 
+FW-0063 declinedOPD Morr
+FW-0064 in_ed   DiscSing
+FW-0065 dischargAE01GGH 
+FW-0066 waiting HOMEWGH 
+FW-0067 transferA&E BGH 
+FW-0068 home    WardUHW 
+FW-0069 held    WardMorr
+FW-0070 approvedWardSing
+FW-0071 declinedWardGGH 
+FW-0072 in_ed   WardWGH 
+FW-0073 dischargWardBGH 
+FW-0074 waiting WardUHW 
+FW-0075 transferMAU Morr
+FW-0076 home    ResuSing
+FW-0077 held    OPD GGH 
+FW-0078 approvedDiscWGH 
+FW-0079 declinedAE01BGH 
+FW-0080 in_ed   HOMEUHW 
+FW-0081 dischargA&E Morr
+FW-0082 waiting WardSing
+FW-0083 transferWardGGH 
+FW-0084 home    WardWGH 
+FW-0085 held    WardBGH 
+FW-0086 approvedWardUHW 
+FW-0087 declinedWardMorr
+FW-0088 in_ed   WardSing
+FW-0089 dischargMAU GGH 
+FW-0090 waiting ResuWGH 
+FW-0091 transferOPD BGH 
+FW-0092 home    DiscUHW 
+FW-0093 held    AE01Morr
+FW-0094 approvedHOMESing
+FW-0095 declinedA&E GGH 
+FW-0096 in_ed   WardWGH 
+FW-0097 dischargWardBGH 
+FW-0098 waiting WardUHW 
+FW-0099 transferWardMorr
+FW-0100 home    WardSing
+FW-0101 held    WardGGH 
+FW-0102 approvedWardWGH 
+FW-0103 declinedMAU BGH 
+FW-0104 in_ed   ResuUHW 
+FW-0105 dischargOPD Morr
+FW-0106 waiting DiscSing
+FW-0107 transferAE01GGH 
+FW-0108 home    HOMEWGH 
+FW-0109 held    A&E BGH 
+FW-0110 approvedWardUHW 
+FW-0111 declinedWardMorr
+FW-0112 in_ed   WardSing
+FW-0113 dischargWardGGH 
+FW-0114 waiting WardWGH 
+FW-0115 transferWardBGH 
+FW-0116 home    WardUHW 
+FW-0117 held    MAU Morr
+FW-0118 approvedResuSing
+FW-0119 declinedOPD GGH 
+FW-0120 in_ed   DiscWGH 
+FW-0121 dischargAE01BGH 
+FW-0122 waiting HOMEUHW 
+FW-0123 transferA&E Morr
+FW-0124 home    WardSing
+FW-0125 held    WardGGH 
+FW-0126 approvedWardWGH 
+FW-0127 declinedWardBGH 
+FW-0128 in_ed   WardUHW 
+FW-0129 dischargWardMorr
+FW-0130 waiting WardSing
+FW-0131 transferMAU GGH 
+FW-0132 home    ResuWGH 
+FW-0133 held    OPD BGH 
+FW-0134 approvedDiscUHW 
+FW-0135 declinedAE01Morr
+FW-0136 in_ed   HOMESing
+FW-0137 dischargA&E GGH 
+FW-0138 waiting WardWGH 
+FW-0139 transferWardBGH 
+FW-0140 home    WardUHW 
+FW-0141 held    WardMorr
+FW-0142 approvedWardSing
+FW-0143 declinedWardGGH 
+FW-0144 in_ed   WardWGH 
+FW-0145 dischargMAU BGH 
+FW-0146 waiting ResuUHW 
+FW-0147 transferOPD Morr
+FW-0148 home    DiscSing
+FW-0149 held    AE01GGH 
+FW-0150 approvedHOMEWGH 

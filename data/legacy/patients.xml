@@ -1,0 +1,2553 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<patients xmlns="urn:affix-io:testing:patients" generated="2026-08-12T12:29:14.174Z">
+  <patient>
+    <id>X-0001</id>
+    <status>discharged</status>
+    <ward>Ward 4</ward>
+    <site>BGH</site>
+    <episode>E-1001</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Rhys</first_name>
+    <last_name>Thomas</last_name>
+    <nhs_number>400 007 9190</nhs_number>
+    <date_of_birth>1945-02-02</date_of_birth>
+    <postcode>SA1 2BI</postcode>
+    <email>Rhys.Thomas.1@example.nhs.uk</email>
+    <phone>+447700017371</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0002</id>
+    <status>waiting</status>
+    <ward>Ward 5</ward>
+    <site>UHW</site>
+    <episode>E-1002</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Anwen</first_name>
+    <last_name>Roberts</last_name>
+    <nhs_number>400 015 8384</nhs_number>
+    <date_of_birth>1946-03-03</date_of_birth>
+    <postcode>NP20 3CJ</postcode>
+    <email>Anwen.Roberts.2@example.nhs.uk</email>
+    <phone>+447700034742</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0003</id>
+    <status>transferred</status>
+    <ward>Ward 6</ward>
+    <site>Morriston</site>
+    <episode>E-1003</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Ioan</first_name>
+    <last_name>Lewis</last_name>
+    <nhs_number>400 023 7578</nhs_number>
+    <date_of_birth>1947-04-04</date_of_birth>
+    <postcode>LL57 4DK</postcode>
+    <email>Ioan.Lewis.3@example.nhs.uk</email>
+    <phone>+447700052113</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0004</id>
+    <status>home</status>
+    <ward>Ward 7</ward>
+    <site>Singleton</site>
+    <episode>E-1004</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Catrin</first_name>
+    <last_name>Hughes</last_name>
+    <nhs_number>400 031 6761</nhs_number>
+    <date_of_birth>1948-05-05</date_of_birth>
+    <postcode>SY23 5EL</postcode>
+    <email>Catrin.Hughes.4@example.nhs.uk</email>
+    <phone>+447700069484</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0005</id>
+    <status>held</status>
+    <ward>MAU</ward>
+    <site>GGH</site>
+    <episode>E-1005</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Owain</first_name>
+    <last_name>Morgan</last_name>
+    <nhs_number>400 039 5955</nhs_number>
+    <date_of_birth>1949-06-06</date_of_birth>
+    <postcode>LD1 6FM</postcode>
+    <email>Owain.Morgan.5@example.nhs.uk</email>
+    <phone>+447700086855</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0006</id>
+    <status>approved</status>
+    <ward>Resus</ward>
+    <site>WGH</site>
+    <episode>E-1006</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Eleri</first_name>
+    <last_name>Griffiths</last_name>
+    <nhs_number>400 047 5142</nhs_number>
+    <date_of_birth>1950-07-07</date_of_birth>
+    <postcode>HR3 7GN</postcode>
+    <email>Eleri.Griffiths.6@example.nhs.uk</email>
+    <phone>+447700104226</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0007</id>
+    <status>declined</status>
+    <ward>OPD</ward>
+    <site>BGH</site>
+    <episode>E-1007</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Dafydd</first_name>
+    <last_name>Edwards</last_name>
+    <nhs_number>400 055 4336</nhs_number>
+    <date_of_birth>1951-08-08</date_of_birth>
+    <postcode>NP44 8HO</postcode>
+    <email>Dafydd.Edwards.7@example.nhs.uk</email>
+    <phone>+447700121597</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0008</id>
+    <status>in_ed</status>
+    <ward>Discharge Lounge</ward>
+    <site>UHW</site>
+    <episode>E-1008</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Megan</first_name>
+    <last_name>Owen</last_name>
+    <nhs_number>400 063 4836</nhs_number>
+    <date_of_birth>1952-09-09</date_of_birth>
+    <postcode>CF10 9IP</postcode>
+    <email>Megan.Owen.8@example.nhs.uk</email>
+    <phone>+447700138968</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0009</id>
+    <status>discharged</status>
+    <ward>AE01</ward>
+    <site>Morriston</site>
+    <episode>E-1009</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Hywel</first_name>
+    <last_name>Price</last_name>
+    <nhs_number>400 071 2713</nhs_number>
+    <date_of_birth>1953-10-10</date_of_birth>
+    <postcode>SA1 1JQ</postcode>
+    <email>Hywel.Price.9@example.nhs.uk</email>
+    <phone>+447700156339</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0010</id>
+    <status>waiting</status>
+    <ward>HOME</ward>
+    <site>Singleton</site>
+    <episode>E-1010</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Siân</first_name>
+    <last_name>Phillips</last_name>
+    <nhs_number>400 079 1907</nhs_number>
+    <date_of_birth>1954-11-11</date_of_birth>
+    <postcode>NP20 2KR</postcode>
+    <email>Siân.Phillips.10@example.nhs.uk</email>
+    <phone>+447700173710</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0011</id>
+    <status>transferred</status>
+    <ward>A&amp;E</ward>
+    <site>GGH</site>
+    <episode>E-1011</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Gareth</first_name>
+    <last_name>Powell</last_name>
+    <nhs_number>400 087 1099</nhs_number>
+    <date_of_birth>1955-12-12</date_of_birth>
+    <postcode>LL57 3LS</postcode>
+    <email>Gareth.Powell.11@example.nhs.uk</email>
+    <phone>+447700191081</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0012</id>
+    <status>home</status>
+    <ward>Ward 1</ward>
+    <site>WGH</site>
+    <episode>E-1012</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Lowri</first_name>
+    <last_name>Jones</last_name>
+    <nhs_number>400 095 0282</nhs_number>
+    <date_of_birth>1956-01-13</date_of_birth>
+    <postcode>SY23 4MT</postcode>
+    <email>Lowri.Jones.12@example.nhs.uk</email>
+    <phone>+447700208452</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0013</id>
+    <status>held</status>
+    <ward>Ward 2</ward>
+    <site>BGH</site>
+    <episode>E-1013</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Alun</first_name>
+    <last_name>Williams</last_name>
+    <nhs_number>400 102 9472</nhs_number>
+    <date_of_birth>1957-02-14</date_of_birth>
+    <postcode>LD1 5NU</postcode>
+    <email>Alun.Williams.13@example.nhs.uk</email>
+    <phone>+447700225823</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0014</id>
+    <status>approved</status>
+    <ward>Ward 3</ward>
+    <site>UHW</site>
+    <episode>E-1014</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Bethan</first_name>
+    <last_name>Davies</last_name>
+    <nhs_number>400 110 8666</nhs_number>
+    <date_of_birth>1958-03-15</date_of_birth>
+    <postcode>HR3 6OV</postcode>
+    <email>Bethan.Davies.14@example.nhs.uk</email>
+    <phone>+447700243194</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0015</id>
+    <status>declined</status>
+    <ward>Ward 4</ward>
+    <site>Morriston</site>
+    <episode>E-1015</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Gwen</first_name>
+    <last_name>Evans</last_name>
+    <nhs_number>400 119 0478</nhs_number>
+    <date_of_birth>1959-04-16</date_of_birth>
+    <postcode>NP44 7PW</postcode>
+    <email>Gwen.Evans.15@example.nhs.uk</email>
+    <phone>+447700260565</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0016</id>
+    <status>in_ed</status>
+    <ward>Ward 5</ward>
+    <site>Singleton</site>
+    <episode>E-1016</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Rhys</first_name>
+    <last_name>Thomas</last_name>
+    <nhs_number>400 126 7047</nhs_number>
+    <date_of_birth>1960-05-17</date_of_birth>
+    <postcode>CF10 8QX</postcode>
+    <email>Rhys.Thomas.16@example.nhs.uk</email>
+    <phone>+447700277936</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0017</id>
+    <status>discharged</status>
+    <ward>Ward 6</ward>
+    <site>GGH</site>
+    <episode>E-1017</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Anwen</first_name>
+    <last_name>Roberts</last_name>
+    <nhs_number>400 134 6230</nhs_number>
+    <date_of_birth>1961-06-18</date_of_birth>
+    <postcode>SA1 9RY</postcode>
+    <email>Anwen.Roberts.17@example.nhs.uk</email>
+    <phone>+447700295307</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0018</id>
+    <status>waiting</status>
+    <ward>Ward 7</ward>
+    <site>WGH</site>
+    <episode>E-1018</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Ioan</first_name>
+    <last_name>Lewis</last_name>
+    <nhs_number>400 142 5424</nhs_number>
+    <date_of_birth>1962-07-19</date_of_birth>
+    <postcode>NP20 1SZ</postcode>
+    <email>Ioan.Lewis.18@example.nhs.uk</email>
+    <phone>+447700312678</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0019</id>
+    <status>transferred</status>
+    <ward>MAU</ward>
+    <site>BGH</site>
+    <episode>E-1019</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Catrin</first_name>
+    <last_name>Hughes</last_name>
+    <nhs_number>400 150 4618</nhs_number>
+    <date_of_birth>1963-08-20</date_of_birth>
+    <postcode>LL57 2TA</postcode>
+    <email>Catrin.Hughes.19@example.nhs.uk</email>
+    <phone>+447700330049</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0020</id>
+    <status>home</status>
+    <ward>Resus</ward>
+    <site>UHW</site>
+    <episode>E-1020</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Owain</first_name>
+    <last_name>Morgan</last_name>
+    <nhs_number>400 158 3801</nhs_number>
+    <date_of_birth>1964-09-21</date_of_birth>
+    <postcode>SY23 3UB</postcode>
+    <email>Owain.Morgan.20@example.nhs.uk</email>
+    <phone>+447700347420</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0021</id>
+    <status>held</status>
+    <ward>OPD</ward>
+    <site>Morriston</site>
+    <episode>E-1021</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Eleri</first_name>
+    <last_name>Griffiths</last_name>
+    <nhs_number>400 166 4305</nhs_number>
+    <date_of_birth>1965-10-22</date_of_birth>
+    <postcode>LD1 4VC</postcode>
+    <email>Eleri.Griffiths.21@example.nhs.uk</email>
+    <phone>+447700364791</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0022</id>
+    <status>approved</status>
+    <ward>Discharge Lounge</ward>
+    <site>Singleton</site>
+    <episode>E-1022</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Dafydd</first_name>
+    <last_name>Edwards</last_name>
+    <nhs_number>400 174 2187</nhs_number>
+    <date_of_birth>1966-11-23</date_of_birth>
+    <postcode>HR3 5WD</postcode>
+    <email>Dafydd.Edwards.22@example.nhs.uk</email>
+    <phone>+447700382162</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0023</id>
+    <status>declined</status>
+    <ward>AE01</ward>
+    <site>GGH</site>
+    <episode>E-1023</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Megan</first_name>
+    <last_name>Owen</last_name>
+    <nhs_number>400 182 1370</nhs_number>
+    <date_of_birth>1967-12-24</date_of_birth>
+    <postcode>NP44 6XE</postcode>
+    <email>Megan.Owen.23@example.nhs.uk</email>
+    <phone>+447700399533</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0024</id>
+    <status>in_ed</status>
+    <ward>HOME</ward>
+    <site>WGH</site>
+    <episode>E-1024</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Hywel</first_name>
+    <last_name>Price</last_name>
+    <nhs_number>400 190 0564</nhs_number>
+    <date_of_birth>1968-01-25</date_of_birth>
+    <postcode>CF10 7YF</postcode>
+    <email>Hywel.Price.24@example.nhs.uk</email>
+    <phone>+447700416904</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0025</id>
+    <status>discharged</status>
+    <ward>A&amp;E</ward>
+    <site>BGH</site>
+    <episode>E-1025</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Siân</first_name>
+    <last_name>Phillips</last_name>
+    <nhs_number>400 197 9756</nhs_number>
+    <date_of_birth>1969-02-26</date_of_birth>
+    <postcode>SA1 8ZG</postcode>
+    <email>Siân.Phillips.25@example.nhs.uk</email>
+    <phone>+447700434275</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0026</id>
+    <status>waiting</status>
+    <ward>Ward 1</ward>
+    <site>UHW</site>
+    <episode>E-1026</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Gareth</first_name>
+    <last_name>Powell</last_name>
+    <nhs_number>400 205 8948</nhs_number>
+    <date_of_birth>1970-03-27</date_of_birth>
+    <postcode>NP20 9AH</postcode>
+    <email>Gareth.Powell.26@example.nhs.uk</email>
+    <phone>+447700451646</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0027</id>
+    <status>transferred</status>
+    <ward>Ward 2</ward>
+    <site>Morriston</site>
+    <episode>E-1027</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Lowri</first_name>
+    <last_name>Jones</last_name>
+    <nhs_number>400 213 8135</nhs_number>
+    <date_of_birth>1971-04-01</date_of_birth>
+    <postcode>LL57 1BI</postcode>
+    <email>Lowri.Jones.27@example.nhs.uk</email>
+    <phone>+447700469017</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0028</id>
+    <status>home</status>
+    <ward>Ward 3</ward>
+    <site>Singleton</site>
+    <episode>E-1028</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Alun</first_name>
+    <last_name>Williams</last_name>
+    <nhs_number>400 221 7329</nhs_number>
+    <date_of_birth>1972-05-02</date_of_birth>
+    <postcode>SY23 2CJ</postcode>
+    <email>Alun.Williams.28@example.nhs.uk</email>
+    <phone>+447700486388</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0029</id>
+    <status>held</status>
+    <ward>Ward 4</ward>
+    <site>GGH</site>
+    <episode>E-1029</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Bethan</first_name>
+    <last_name>Davies</last_name>
+    <nhs_number>400 229 6512</nhs_number>
+    <date_of_birth>1973-06-03</date_of_birth>
+    <postcode>LD1 3DK</postcode>
+    <email>Bethan.Davies.29@example.nhs.uk</email>
+    <phone>+447700503759</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0030</id>
+    <status>approved</status>
+    <ward>Ward 5</ward>
+    <site>WGH</site>
+    <episode>E-1030</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Gwen</first_name>
+    <last_name>Evans</last_name>
+    <nhs_number>400 237 5706</nhs_number>
+    <date_of_birth>1974-07-04</date_of_birth>
+    <postcode>HR3 4EL</postcode>
+    <email>Gwen.Evans.30@example.nhs.uk</email>
+    <phone>+447700521130</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0031</id>
+    <status>declined</status>
+    <ward>Ward 6</ward>
+    <site>BGH</site>
+    <episode>E-1031</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Rhys</first_name>
+    <last_name>Thomas</last_name>
+    <nhs_number>400 245 4894</nhs_number>
+    <date_of_birth>1975-08-05</date_of_birth>
+    <postcode>NP44 5FM</postcode>
+    <email>Rhys.Thomas.31@example.nhs.uk</email>
+    <phone>+447700538501</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0032</id>
+    <status>in_ed</status>
+    <ward>Ward 7</ward>
+    <site>UHW</site>
+    <episode>E-1032</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Anwen</first_name>
+    <last_name>Roberts</last_name>
+    <nhs_number>400 253 4081</nhs_number>
+    <date_of_birth>1976-09-06</date_of_birth>
+    <postcode>CF10 6GN</postcode>
+    <email>Anwen.Roberts.32@example.nhs.uk</email>
+    <phone>+447700555872</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0033</id>
+    <status>discharged</status>
+    <ward>MAU</ward>
+    <site>Morriston</site>
+    <episode>E-1033</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Ioan</first_name>
+    <last_name>Lewis</last_name>
+    <nhs_number>400 261 3275</nhs_number>
+    <date_of_birth>1977-10-07</date_of_birth>
+    <postcode>SA1 7HO</postcode>
+    <email>Ioan.Lewis.33@example.nhs.uk</email>
+    <phone>+447700573243</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0034</id>
+    <status>waiting</status>
+    <ward>Resus</ward>
+    <site>Singleton</site>
+    <episode>E-1034</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Catrin</first_name>
+    <last_name>Hughes</last_name>
+    <nhs_number>400 269 2469</nhs_number>
+    <date_of_birth>1978-11-08</date_of_birth>
+    <postcode>NP20 8IP</postcode>
+    <email>Catrin.Hughes.34@example.nhs.uk</email>
+    <phone>+447700590614</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0035</id>
+    <status>transferred</status>
+    <ward>OPD</ward>
+    <site>GGH</site>
+    <episode>E-1035</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Owain</first_name>
+    <last_name>Morgan</last_name>
+    <nhs_number>400 277 1652</nhs_number>
+    <date_of_birth>1979-12-09</date_of_birth>
+    <postcode>LL57 9JQ</postcode>
+    <email>Owain.Morgan.35@example.nhs.uk</email>
+    <phone>+447700607985</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0036</id>
+    <status>home</status>
+    <ward>Discharge Lounge</ward>
+    <site>WGH</site>
+    <episode>E-1036</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Eleri</first_name>
+    <last_name>Griffiths</last_name>
+    <nhs_number>400 285 0846</nhs_number>
+    <date_of_birth>1980-01-10</date_of_birth>
+    <postcode>SY23 1KR</postcode>
+    <email>Eleri.Griffiths.36@example.nhs.uk</email>
+    <phone>+447700625356</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0037</id>
+    <status>held</status>
+    <ward>AE01</ward>
+    <site>BGH</site>
+    <episode>E-1037</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Dafydd</first_name>
+    <last_name>Edwards</last_name>
+    <nhs_number>400 293 0033</nhs_number>
+    <date_of_birth>1981-02-11</date_of_birth>
+    <postcode>LD1 2LS</postcode>
+    <email>Dafydd.Edwards.37@example.nhs.uk</email>
+    <phone>+447700642727</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0038</id>
+    <status>approved</status>
+    <ward>HOME</ward>
+    <site>UHW</site>
+    <episode>E-1038</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Megan</first_name>
+    <last_name>Owen</last_name>
+    <nhs_number>400 300 9223</nhs_number>
+    <date_of_birth>1982-03-12</date_of_birth>
+    <postcode>HR3 3MT</postcode>
+    <email>Megan.Owen.38@example.nhs.uk</email>
+    <phone>+447700660098</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0039</id>
+    <status>declined</status>
+    <ward>A&amp;E</ward>
+    <site>Morriston</site>
+    <episode>E-1039</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Hywel</first_name>
+    <last_name>Price</last_name>
+    <nhs_number>400 308 8417</nhs_number>
+    <date_of_birth>1983-04-13</date_of_birth>
+    <postcode>NP44 4NU</postcode>
+    <email>Hywel.Price.39@example.nhs.uk</email>
+    <phone>+447700677469</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0040</id>
+    <status>in_ed</status>
+    <ward>Ward 1</ward>
+    <site>Singleton</site>
+    <episode>E-1040</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Siân</first_name>
+    <last_name>Phillips</last_name>
+    <nhs_number>400 316 7600</nhs_number>
+    <date_of_birth>1984-05-14</date_of_birth>
+    <postcode>CF10 5OV</postcode>
+    <email>Siân.Phillips.40@example.nhs.uk</email>
+    <phone>+447700694840</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0041</id>
+    <status>discharged</status>
+    <ward>Ward 2</ward>
+    <site>GGH</site>
+    <episode>E-1041</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Gareth</first_name>
+    <last_name>Powell</last_name>
+    <nhs_number>400 324 6799</nhs_number>
+    <date_of_birth>1985-06-15</date_of_birth>
+    <postcode>SA1 6PW</postcode>
+    <email>Gareth.Powell.41@example.nhs.uk</email>
+    <phone>+447700712211</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0042</id>
+    <status>waiting</status>
+    <ward>Ward 3</ward>
+    <site>WGH</site>
+    <episode>E-1042</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Lowri</first_name>
+    <last_name>Jones</last_name>
+    <nhs_number>400 332 5982</nhs_number>
+    <date_of_birth>1986-07-16</date_of_birth>
+    <postcode>NP20 7QX</postcode>
+    <email>Lowri.Jones.42@example.nhs.uk</email>
+    <phone>+447700729582</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0043</id>
+    <status>transferred</status>
+    <ward>Ward 4</ward>
+    <site>BGH</site>
+    <episode>E-1043</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Alun</first_name>
+    <last_name>Williams</last_name>
+    <nhs_number>400 340 6486</nhs_number>
+    <date_of_birth>1987-08-17</date_of_birth>
+    <postcode>LL57 8RY</postcode>
+    <email>Alun.Williams.43@example.nhs.uk</email>
+    <phone>+447700746953</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0044</id>
+    <status>home</status>
+    <ward>Ward 5</ward>
+    <site>UHW</site>
+    <episode>E-1044</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Bethan</first_name>
+    <last_name>Davies</last_name>
+    <nhs_number>400 348 4363</nhs_number>
+    <date_of_birth>1988-09-18</date_of_birth>
+    <postcode>SY23 9SZ</postcode>
+    <email>Bethan.Davies.44@example.nhs.uk</email>
+    <phone>+447700764324</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0045</id>
+    <status>held</status>
+    <ward>Ward 6</ward>
+    <site>Morriston</site>
+    <episode>E-1045</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Gwen</first_name>
+    <last_name>Evans</last_name>
+    <nhs_number>400 356 3557</nhs_number>
+    <date_of_birth>1989-10-19</date_of_birth>
+    <postcode>LD1 1TA</postcode>
+    <email>Gwen.Evans.45@example.nhs.uk</email>
+    <phone>+447700781695</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0046</id>
+    <status>approved</status>
+    <ward>Ward 7</ward>
+    <site>Singleton</site>
+    <episode>E-1046</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Rhys</first_name>
+    <last_name>Thomas</last_name>
+    <nhs_number>400 364 2740</nhs_number>
+    <date_of_birth>1990-11-20</date_of_birth>
+    <postcode>HR3 2UB</postcode>
+    <email>Rhys.Thomas.46@example.nhs.uk</email>
+    <phone>+447700799066</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0047</id>
+    <status>declined</status>
+    <ward>MAU</ward>
+    <site>GGH</site>
+    <episode>E-1047</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Anwen</first_name>
+    <last_name>Roberts</last_name>
+    <nhs_number>400 372 1934</nhs_number>
+    <date_of_birth>1991-12-21</date_of_birth>
+    <postcode>NP44 3VC</postcode>
+    <email>Anwen.Roberts.47@example.nhs.uk</email>
+    <phone>+447700816437</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0048</id>
+    <status>in_ed</status>
+    <ward>Resus</ward>
+    <site>WGH</site>
+    <episode>E-1048</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Ioan</first_name>
+    <last_name>Lewis</last_name>
+    <nhs_number>400 380 1121</nhs_number>
+    <date_of_birth>1992-01-22</date_of_birth>
+    <postcode>CF10 4WD</postcode>
+    <email>Ioan.Lewis.48@example.nhs.uk</email>
+    <phone>+447700833808</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0049</id>
+    <status>discharged</status>
+    <ward>OPD</ward>
+    <site>BGH</site>
+    <episode>E-1049</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Catrin</first_name>
+    <last_name>Hughes</last_name>
+    <nhs_number>400 388 0315</nhs_number>
+    <date_of_birth>1993-02-23</date_of_birth>
+    <postcode>SA1 5XE</postcode>
+    <email>Catrin.Hughes.49@example.nhs.uk</email>
+    <phone>+447700851179</phone>
+    <lastUpdated>2026-08-12T12:23:14.175Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0050</id>
+    <status>waiting</status>
+    <ward>Discharge Lounge</ward>
+    <site>UHW</site>
+    <episode>E-1050</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Owain</first_name>
+    <last_name>Morgan</last_name>
+    <nhs_number>400 395 9507</nhs_number>
+    <date_of_birth>1994-03-24</date_of_birth>
+    <postcode>NP20 6YF</postcode>
+    <email>Owain.Morgan.50@example.nhs.uk</email>
+    <phone>+447700868550</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0051</id>
+    <status>transferred</status>
+    <ward>AE01</ward>
+    <site>Morriston</site>
+    <episode>E-1051</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Eleri</first_name>
+    <last_name>Griffiths</last_name>
+    <nhs_number>400 403 8693</nhs_number>
+    <date_of_birth>1995-04-25</date_of_birth>
+    <postcode>LL57 7ZG</postcode>
+    <email>Eleri.Griffiths.51@example.nhs.uk</email>
+    <phone>+447700885921</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0052</id>
+    <status>home</status>
+    <ward>HOME</ward>
+    <site>Singleton</site>
+    <episode>E-1052</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Dafydd</first_name>
+    <last_name>Edwards</last_name>
+    <nhs_number>400 411 7887</nhs_number>
+    <date_of_birth>1996-05-26</date_of_birth>
+    <postcode>SY23 8AH</postcode>
+    <email>Dafydd.Edwards.52@example.nhs.uk</email>
+    <phone>+447700903292</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0053</id>
+    <status>held</status>
+    <ward>A&amp;E</ward>
+    <site>GGH</site>
+    <episode>E-1053</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Megan</first_name>
+    <last_name>Owen</last_name>
+    <nhs_number>400 419 7074</nhs_number>
+    <date_of_birth>1997-06-27</date_of_birth>
+    <postcode>LD1 9BI</postcode>
+    <email>Megan.Owen.53@example.nhs.uk</email>
+    <phone>+447700920663</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0054</id>
+    <status>approved</status>
+    <ward>Ward 1</ward>
+    <site>WGH</site>
+    <episode>E-1054</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Hywel</first_name>
+    <last_name>Price</last_name>
+    <nhs_number>400 427 6268</nhs_number>
+    <date_of_birth>1998-07-01</date_of_birth>
+    <postcode>HR3 1CJ</postcode>
+    <email>Hywel.Price.54@example.nhs.uk</email>
+    <phone>+447700938034</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0055</id>
+    <status>declined</status>
+    <ward>Ward 2</ward>
+    <site>BGH</site>
+    <episode>E-1055</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Siân</first_name>
+    <last_name>Phillips</last_name>
+    <nhs_number>400 435 5451</nhs_number>
+    <date_of_birth>1999-08-02</date_of_birth>
+    <postcode>NP44 2DK</postcode>
+    <email>Siân.Phillips.55@example.nhs.uk</email>
+    <phone>+447700955405</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0056</id>
+    <status>in_ed</status>
+    <ward>Ward 3</ward>
+    <site>UHW</site>
+    <episode>E-1056</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Gareth</first_name>
+    <last_name>Powell</last_name>
+    <nhs_number>400 443 4645</nhs_number>
+    <date_of_birth>1944-09-03</date_of_birth>
+    <postcode>CF10 3EL</postcode>
+    <email>Gareth.Powell.56@example.nhs.uk</email>
+    <phone>+447700972776</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0057</id>
+    <status>discharged</status>
+    <ward>Ward 4</ward>
+    <site>Morriston</site>
+    <episode>E-1057</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Lowri</first_name>
+    <last_name>Jones</last_name>
+    <nhs_number>400 451 3839</nhs_number>
+    <date_of_birth>1945-10-04</date_of_birth>
+    <postcode>SA1 4FM</postcode>
+    <email>Lowri.Jones.57@example.nhs.uk</email>
+    <phone>+447700990147</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0058</id>
+    <status>waiting</status>
+    <ward>Ward 5</ward>
+    <site>Singleton</site>
+    <episode>E-1058</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Alun</first_name>
+    <last_name>Williams</last_name>
+    <nhs_number>400 459 3026</nhs_number>
+    <date_of_birth>1946-11-05</date_of_birth>
+    <postcode>NP20 5GN</postcode>
+    <email>Alun.Williams.58@example.nhs.uk</email>
+    <phone>+447701007518</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0059</id>
+    <status>transferred</status>
+    <ward>Ward 6</ward>
+    <site>GGH</site>
+    <episode>E-1059</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Bethan</first_name>
+    <last_name>Davies</last_name>
+    <nhs_number>400 467 3526</nhs_number>
+    <date_of_birth>1947-12-06</date_of_birth>
+    <postcode>LL57 6HO</postcode>
+    <email>Bethan.Davies.59@example.nhs.uk</email>
+    <phone>+447701024889</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0060</id>
+    <status>home</status>
+    <ward>Ward 7</ward>
+    <site>WGH</site>
+    <episode>E-1060</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Gwen</first_name>
+    <last_name>Evans</last_name>
+    <nhs_number>400 475 1403</nhs_number>
+    <date_of_birth>1948-01-07</date_of_birth>
+    <postcode>SY23 7IP</postcode>
+    <email>Gwen.Evans.60@example.nhs.uk</email>
+    <phone>+447701042260</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0061</id>
+    <status>held</status>
+    <ward>MAU</ward>
+    <site>BGH</site>
+    <episode>E-1061</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Rhys</first_name>
+    <last_name>Thomas</last_name>
+    <nhs_number>400 483 0591</nhs_number>
+    <date_of_birth>1949-02-08</date_of_birth>
+    <postcode>LD1 8JQ</postcode>
+    <email>Rhys.Thomas.61@example.nhs.uk</email>
+    <phone>+447701059631</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0062</id>
+    <status>approved</status>
+    <ward>Resus</ward>
+    <site>UHW</site>
+    <episode>E-1062</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Anwen</first_name>
+    <last_name>Roberts</last_name>
+    <nhs_number>400 490 9783</nhs_number>
+    <date_of_birth>1950-03-09</date_of_birth>
+    <postcode>HR3 9KR</postcode>
+    <email>Anwen.Roberts.62@example.nhs.uk</email>
+    <phone>+447701077002</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0063</id>
+    <status>declined</status>
+    <ward>OPD</ward>
+    <site>Morriston</site>
+    <episode>E-1063</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Ioan</first_name>
+    <last_name>Lewis</last_name>
+    <nhs_number>400 498 8977</nhs_number>
+    <date_of_birth>1951-04-10</date_of_birth>
+    <postcode>NP44 1LS</postcode>
+    <email>Ioan.Lewis.63@example.nhs.uk</email>
+    <phone>+447701094373</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0064</id>
+    <status>in_ed</status>
+    <ward>Discharge Lounge</ward>
+    <site>Singleton</site>
+    <episode>E-1064</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Catrin</first_name>
+    <last_name>Hughes</last_name>
+    <nhs_number>400 506 8162</nhs_number>
+    <date_of_birth>1952-05-11</date_of_birth>
+    <postcode>CF10 2MT</postcode>
+    <email>Catrin.Hughes.64@example.nhs.uk</email>
+    <phone>+447701111744</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0065</id>
+    <status>discharged</status>
+    <ward>AE01</ward>
+    <site>GGH</site>
+    <episode>E-1065</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Owain</first_name>
+    <last_name>Morgan</last_name>
+    <nhs_number>400 514 7356</nhs_number>
+    <date_of_birth>1953-06-12</date_of_birth>
+    <postcode>SA1 3NU</postcode>
+    <email>Owain.Morgan.65@example.nhs.uk</email>
+    <phone>+447701129115</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0066</id>
+    <status>waiting</status>
+    <ward>HOME</ward>
+    <site>WGH</site>
+    <episode>E-1066</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Eleri</first_name>
+    <last_name>Griffiths</last_name>
+    <nhs_number>400 522 7856</nhs_number>
+    <date_of_birth>1954-07-13</date_of_birth>
+    <postcode>NP20 4OV</postcode>
+    <email>Eleri.Griffiths.66@example.nhs.uk</email>
+    <phone>+447701146486</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0067</id>
+    <status>transferred</status>
+    <ward>A&amp;E</ward>
+    <site>BGH</site>
+    <episode>E-1067</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Dafydd</first_name>
+    <last_name>Edwards</last_name>
+    <nhs_number>400 530 5733</nhs_number>
+    <date_of_birth>1955-08-14</date_of_birth>
+    <postcode>LL57 5PW</postcode>
+    <email>Dafydd.Edwards.67@example.nhs.uk</email>
+    <phone>+447701163857</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0068</id>
+    <status>home</status>
+    <ward>Ward 1</ward>
+    <site>UHW</site>
+    <episode>E-1068</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Megan</first_name>
+    <last_name>Owen</last_name>
+    <nhs_number>400 538 4927</nhs_number>
+    <date_of_birth>1956-09-15</date_of_birth>
+    <postcode>SY23 6QX</postcode>
+    <email>Megan.Owen.68@example.nhs.uk</email>
+    <phone>+447701181228</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0069</id>
+    <status>held</status>
+    <ward>Ward 2</ward>
+    <site>Morriston</site>
+    <episode>E-1069</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Hywel</first_name>
+    <last_name>Price</last_name>
+    <nhs_number>400 546 4114</nhs_number>
+    <date_of_birth>1957-10-16</date_of_birth>
+    <postcode>LD1 7RY</postcode>
+    <email>Hywel.Price.69@example.nhs.uk</email>
+    <phone>+447701198599</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0070</id>
+    <status>approved</status>
+    <ward>Ward 3</ward>
+    <site>Singleton</site>
+    <episode>E-1070</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Siân</first_name>
+    <last_name>Phillips</last_name>
+    <nhs_number>400 554 3308</nhs_number>
+    <date_of_birth>1958-11-17</date_of_birth>
+    <postcode>HR3 8SZ</postcode>
+    <email>Siân.Phillips.70@example.nhs.uk</email>
+    <phone>+447701215970</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0071</id>
+    <status>declined</status>
+    <ward>Ward 4</ward>
+    <site>GGH</site>
+    <episode>E-1071</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Gareth</first_name>
+    <last_name>Powell</last_name>
+    <nhs_number>400 562 2496</nhs_number>
+    <date_of_birth>1959-12-18</date_of_birth>
+    <postcode>NP44 9TA</postcode>
+    <email>Gareth.Powell.71@example.nhs.uk</email>
+    <phone>+447701233341</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0072</id>
+    <status>in_ed</status>
+    <ward>Ward 5</ward>
+    <site>WGH</site>
+    <episode>E-1072</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Lowri</first_name>
+    <last_name>Jones</last_name>
+    <nhs_number>400 570 2996</nhs_number>
+    <date_of_birth>1960-01-19</date_of_birth>
+    <postcode>CF10 1UB</postcode>
+    <email>Lowri.Jones.72@example.nhs.uk</email>
+    <phone>+447701250712</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0073</id>
+    <status>discharged</status>
+    <ward>Ward 6</ward>
+    <site>BGH</site>
+    <episode>E-1073</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Alun</first_name>
+    <last_name>Williams</last_name>
+    <nhs_number>400 578 0873</nhs_number>
+    <date_of_birth>1961-02-20</date_of_birth>
+    <postcode>SA1 2VC</postcode>
+    <email>Alun.Williams.73@example.nhs.uk</email>
+    <phone>+447701268083</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0074</id>
+    <status>waiting</status>
+    <ward>Ward 7</ward>
+    <site>UHW</site>
+    <episode>E-1074</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Bethan</first_name>
+    <last_name>Davies</last_name>
+    <nhs_number>400 586 0060</nhs_number>
+    <date_of_birth>1962-03-21</date_of_birth>
+    <postcode>NP20 3WD</postcode>
+    <email>Bethan.Davies.74@example.nhs.uk</email>
+    <phone>+447701285454</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0075</id>
+    <status>transferred</status>
+    <ward>MAU</ward>
+    <site>Morriston</site>
+    <episode>E-1075</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Gwen</first_name>
+    <last_name>Evans</last_name>
+    <nhs_number>400 593 9252</nhs_number>
+    <date_of_birth>1963-04-22</date_of_birth>
+    <postcode>LL57 4XE</postcode>
+    <email>Gwen.Evans.75@example.nhs.uk</email>
+    <phone>+447701302825</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0076</id>
+    <status>home</status>
+    <ward>Resus</ward>
+    <site>Singleton</site>
+    <episode>E-1076</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Rhys</first_name>
+    <last_name>Thomas</last_name>
+    <nhs_number>400 601 8444</nhs_number>
+    <date_of_birth>1964-05-23</date_of_birth>
+    <postcode>SY23 5YF</postcode>
+    <email>Rhys.Thomas.76@example.nhs.uk</email>
+    <phone>+447701320196</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0077</id>
+    <status>held</status>
+    <ward>OPD</ward>
+    <site>GGH</site>
+    <episode>E-1077</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Anwen</first_name>
+    <last_name>Roberts</last_name>
+    <nhs_number>400 609 7638</nhs_number>
+    <date_of_birth>1965-06-24</date_of_birth>
+    <postcode>LD1 6ZG</postcode>
+    <email>Anwen.Roberts.77@example.nhs.uk</email>
+    <phone>+447701337567</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0078</id>
+    <status>approved</status>
+    <ward>Discharge Lounge</ward>
+    <site>WGH</site>
+    <episode>E-1078</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Ioan</first_name>
+    <last_name>Lewis</last_name>
+    <nhs_number>400 617 6821</nhs_number>
+    <date_of_birth>1966-07-25</date_of_birth>
+    <postcode>HR3 7AH</postcode>
+    <email>Ioan.Lewis.78@example.nhs.uk</email>
+    <phone>+447701354938</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0079</id>
+    <status>declined</status>
+    <ward>AE01</ward>
+    <site>BGH</site>
+    <episode>E-1079</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Catrin</first_name>
+    <last_name>Hughes</last_name>
+    <nhs_number>400 625 6019</nhs_number>
+    <date_of_birth>1967-08-26</date_of_birth>
+    <postcode>NP44 8BI</postcode>
+    <email>Catrin.Hughes.79@example.nhs.uk</email>
+    <phone>+447701372309</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0080</id>
+    <status>in_ed</status>
+    <ward>HOME</ward>
+    <site>UHW</site>
+    <episode>E-1080</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Owain</first_name>
+    <last_name>Morgan</last_name>
+    <nhs_number>400 633 5202</nhs_number>
+    <date_of_birth>1968-09-27</date_of_birth>
+    <postcode>CF10 9CJ</postcode>
+    <email>Owain.Morgan.80@example.nhs.uk</email>
+    <phone>+447701389680</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0081</id>
+    <status>discharged</status>
+    <ward>A&amp;E</ward>
+    <site>Morriston</site>
+    <episode>E-1081</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Eleri</first_name>
+    <last_name>Griffiths</last_name>
+    <nhs_number>400 641 4390</nhs_number>
+    <date_of_birth>1969-10-01</date_of_birth>
+    <postcode>SA1 1DK</postcode>
+    <email>Eleri.Griffiths.81@example.nhs.uk</email>
+    <phone>+447701407051</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0082</id>
+    <status>waiting</status>
+    <ward>Ward 1</ward>
+    <site>Singleton</site>
+    <episode>E-1082</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Dafydd</first_name>
+    <last_name>Edwards</last_name>
+    <nhs_number>400 649 3584</nhs_number>
+    <date_of_birth>1970-11-02</date_of_birth>
+    <postcode>NP20 2EL</postcode>
+    <email>Dafydd.Edwards.82@example.nhs.uk</email>
+    <phone>+447701424422</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0083</id>
+    <status>transferred</status>
+    <ward>Ward 2</ward>
+    <site>GGH</site>
+    <episode>E-1083</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Megan</first_name>
+    <last_name>Owen</last_name>
+    <nhs_number>400 657 2778</nhs_number>
+    <date_of_birth>1971-12-03</date_of_birth>
+    <postcode>LL57 3FM</postcode>
+    <email>Megan.Owen.83@example.nhs.uk</email>
+    <phone>+447701441793</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0084</id>
+    <status>home</status>
+    <ward>Ward 3</ward>
+    <site>WGH</site>
+    <episode>E-1084</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Hywel</first_name>
+    <last_name>Price</last_name>
+    <nhs_number>400 665 1961</nhs_number>
+    <date_of_birth>1972-01-04</date_of_birth>
+    <postcode>SY23 4GN</postcode>
+    <email>Hywel.Price.84@example.nhs.uk</email>
+    <phone>+447701459164</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0085</id>
+    <status>held</status>
+    <ward>Ward 4</ward>
+    <site>BGH</site>
+    <episode>E-1085</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Siân</first_name>
+    <last_name>Phillips</last_name>
+    <nhs_number>400 673 1159</nhs_number>
+    <date_of_birth>1973-02-05</date_of_birth>
+    <postcode>LD1 5HO</postcode>
+    <email>Siân.Phillips.85@example.nhs.uk</email>
+    <phone>+447701476535</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0086</id>
+    <status>approved</status>
+    <ward>Ward 5</ward>
+    <site>UHW</site>
+    <episode>E-1086</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Gareth</first_name>
+    <last_name>Powell</last_name>
+    <nhs_number>400 681 0342</nhs_number>
+    <date_of_birth>1974-03-06</date_of_birth>
+    <postcode>HR3 6IP</postcode>
+    <email>Gareth.Powell.86@example.nhs.uk</email>
+    <phone>+447701493906</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0087</id>
+    <status>declined</status>
+    <ward>Ward 6</ward>
+    <site>Morriston</site>
+    <episode>E-1087</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Lowri</first_name>
+    <last_name>Jones</last_name>
+    <nhs_number>400 688 9534</nhs_number>
+    <date_of_birth>1975-04-07</date_of_birth>
+    <postcode>NP44 7JQ</postcode>
+    <email>Lowri.Jones.87@example.nhs.uk</email>
+    <phone>+447701511277</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0088</id>
+    <status>in_ed</status>
+    <ward>Ward 7</ward>
+    <site>Singleton</site>
+    <episode>E-1088</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Alun</first_name>
+    <last_name>Williams</last_name>
+    <nhs_number>400 696 8728</nhs_number>
+    <date_of_birth>1976-05-08</date_of_birth>
+    <postcode>CF10 8KR</postcode>
+    <email>Alun.Williams.88@example.nhs.uk</email>
+    <phone>+447701528648</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0089</id>
+    <status>discharged</status>
+    <ward>MAU</ward>
+    <site>GGH</site>
+    <episode>E-1089</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Bethan</first_name>
+    <last_name>Davies</last_name>
+    <nhs_number>400 705 0538</nhs_number>
+    <date_of_birth>1977-06-09</date_of_birth>
+    <postcode>SA1 9LS</postcode>
+    <email>Bethan.Davies.89@example.nhs.uk</email>
+    <phone>+447701546019</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0090</id>
+    <status>waiting</status>
+    <ward>Resus</ward>
+    <site>WGH</site>
+    <episode>E-1090</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Gwen</first_name>
+    <last_name>Evans</last_name>
+    <nhs_number>400 712 7107</nhs_number>
+    <date_of_birth>1978-07-10</date_of_birth>
+    <postcode>NP20 1MT</postcode>
+    <email>Gwen.Evans.90@example.nhs.uk</email>
+    <phone>+447701563390</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0091</id>
+    <status>transferred</status>
+    <ward>OPD</ward>
+    <site>BGH</site>
+    <episode>E-1091</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Rhys</first_name>
+    <last_name>Thomas</last_name>
+    <nhs_number>400 720 6295</nhs_number>
+    <date_of_birth>1979-08-11</date_of_birth>
+    <postcode>LL57 2NU</postcode>
+    <email>Rhys.Thomas.91@example.nhs.uk</email>
+    <phone>+447701580761</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0092</id>
+    <status>home</status>
+    <ward>Discharge Lounge</ward>
+    <site>UHW</site>
+    <episode>E-1092</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Anwen</first_name>
+    <last_name>Roberts</last_name>
+    <nhs_number>400 728 5489</nhs_number>
+    <date_of_birth>1980-09-12</date_of_birth>
+    <postcode>SY23 3OV</postcode>
+    <email>Anwen.Roberts.92@example.nhs.uk</email>
+    <phone>+447701598132</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0093</id>
+    <status>held</status>
+    <ward>AE01</ward>
+    <site>Morriston</site>
+    <episode>E-1093</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Ioan</first_name>
+    <last_name>Lewis</last_name>
+    <nhs_number>400 736 4672</nhs_number>
+    <date_of_birth>1981-10-13</date_of_birth>
+    <postcode>LD1 4PW</postcode>
+    <email>Ioan.Lewis.93@example.nhs.uk</email>
+    <phone>+447701615503</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0094</id>
+    <status>approved</status>
+    <ward>HOME</ward>
+    <site>Singleton</site>
+    <episode>E-1094</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Catrin</first_name>
+    <last_name>Hughes</last_name>
+    <nhs_number>400 744 3866</nhs_number>
+    <date_of_birth>1982-11-14</date_of_birth>
+    <postcode>HR3 5QX</postcode>
+    <email>Catrin.Hughes.94@example.nhs.uk</email>
+    <phone>+447701632874</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0095</id>
+    <status>declined</status>
+    <ward>A&amp;E</ward>
+    <site>GGH</site>
+    <episode>E-1095</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Owain</first_name>
+    <last_name>Morgan</last_name>
+    <nhs_number>400 752 3053</nhs_number>
+    <date_of_birth>1983-12-15</date_of_birth>
+    <postcode>NP44 6RY</postcode>
+    <email>Owain.Morgan.95@example.nhs.uk</email>
+    <phone>+447701650245</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0096</id>
+    <status>in_ed</status>
+    <ward>Ward 1</ward>
+    <site>WGH</site>
+    <episode>E-1096</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Eleri</first_name>
+    <last_name>Griffiths</last_name>
+    <nhs_number>400 760 2247</nhs_number>
+    <date_of_birth>1984-01-16</date_of_birth>
+    <postcode>CF10 7SZ</postcode>
+    <email>Eleri.Griffiths.96@example.nhs.uk</email>
+    <phone>+447701667616</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0097</id>
+    <status>discharged</status>
+    <ward>Ward 2</ward>
+    <site>BGH</site>
+    <episode>E-1097</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Dafydd</first_name>
+    <last_name>Edwards</last_name>
+    <nhs_number>400 768 1430</nhs_number>
+    <date_of_birth>1985-02-17</date_of_birth>
+    <postcode>SA1 8TA</postcode>
+    <email>Dafydd.Edwards.97@example.nhs.uk</email>
+    <phone>+447701684987</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0098</id>
+    <status>waiting</status>
+    <ward>Ward 3</ward>
+    <site>UHW</site>
+    <episode>E-1098</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Megan</first_name>
+    <last_name>Owen</last_name>
+    <nhs_number>400 776 0624</nhs_number>
+    <date_of_birth>1986-03-18</date_of_birth>
+    <postcode>NP20 9UB</postcode>
+    <email>Megan.Owen.98@example.nhs.uk</email>
+    <phone>+447701702358</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0099</id>
+    <status>transferred</status>
+    <ward>Ward 4</ward>
+    <site>Morriston</site>
+    <episode>E-1099</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Hywel</first_name>
+    <last_name>Price</last_name>
+    <nhs_number>400 783 9816</nhs_number>
+    <date_of_birth>1987-04-19</date_of_birth>
+    <postcode>LL57 1VC</postcode>
+    <email>Hywel.Price.99@example.nhs.uk</email>
+    <phone>+447701719729</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0100</id>
+    <status>home</status>
+    <ward>Ward 5</ward>
+    <site>Singleton</site>
+    <episode>E-1100</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Siân</first_name>
+    <last_name>Phillips</last_name>
+    <nhs_number>400 791 9003</nhs_number>
+    <date_of_birth>1988-05-20</date_of_birth>
+    <postcode>SY23 2WD</postcode>
+    <email>Siân.Phillips.100@example.nhs.uk</email>
+    <phone>+447701737100</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0101</id>
+    <status>held</status>
+    <ward>Ward 6</ward>
+    <site>GGH</site>
+    <episode>E-1101</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Gareth</first_name>
+    <last_name>Powell</last_name>
+    <nhs_number>400 799 8191</nhs_number>
+    <date_of_birth>1989-06-21</date_of_birth>
+    <postcode>LD1 3XE</postcode>
+    <email>Gareth.Powell.101@example.nhs.uk</email>
+    <phone>+447701754471</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0102</id>
+    <status>approved</status>
+    <ward>Ward 7</ward>
+    <site>WGH</site>
+    <episode>E-1102</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Lowri</first_name>
+    <last_name>Jones</last_name>
+    <nhs_number>400 807 7383</nhs_number>
+    <date_of_birth>1990-07-22</date_of_birth>
+    <postcode>HR3 4YF</postcode>
+    <email>Lowri.Jones.102@example.nhs.uk</email>
+    <phone>+447701771842</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0103</id>
+    <status>declined</status>
+    <ward>MAU</ward>
+    <site>BGH</site>
+    <episode>E-1103</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Alun</first_name>
+    <last_name>Williams</last_name>
+    <nhs_number>400 815 6577</nhs_number>
+    <date_of_birth>1991-08-23</date_of_birth>
+    <postcode>NP44 5ZG</postcode>
+    <email>Alun.Williams.103@example.nhs.uk</email>
+    <phone>+447701789213</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0104</id>
+    <status>in_ed</status>
+    <ward>Resus</ward>
+    <site>UHW</site>
+    <episode>E-1104</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Bethan</first_name>
+    <last_name>Davies</last_name>
+    <nhs_number>400 823 5760</nhs_number>
+    <date_of_birth>1992-09-24</date_of_birth>
+    <postcode>CF10 6AH</postcode>
+    <email>Bethan.Davies.104@example.nhs.uk</email>
+    <phone>+447701806584</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0105</id>
+    <status>discharged</status>
+    <ward>OPD</ward>
+    <site>Morriston</site>
+    <episode>E-1105</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Gwen</first_name>
+    <last_name>Evans</last_name>
+    <nhs_number>400 831 4954</nhs_number>
+    <date_of_birth>1993-10-25</date_of_birth>
+    <postcode>SA1 7BI</postcode>
+    <email>Gwen.Evans.105@example.nhs.uk</email>
+    <phone>+447701823955</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0106</id>
+    <status>waiting</status>
+    <ward>Discharge Lounge</ward>
+    <site>Singleton</site>
+    <episode>E-1106</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Rhys</first_name>
+    <last_name>Thomas</last_name>
+    <nhs_number>400 839 4141</nhs_number>
+    <date_of_birth>1994-11-26</date_of_birth>
+    <postcode>NP20 8CJ</postcode>
+    <email>Rhys.Thomas.106@example.nhs.uk</email>
+    <phone>+447701841326</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0107</id>
+    <status>transferred</status>
+    <ward>AE01</ward>
+    <site>GGH</site>
+    <episode>E-1107</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Anwen</first_name>
+    <last_name>Roberts</last_name>
+    <nhs_number>400 847 3335</nhs_number>
+    <date_of_birth>1995-12-27</date_of_birth>
+    <postcode>LL57 9DK</postcode>
+    <email>Anwen.Roberts.107@example.nhs.uk</email>
+    <phone>+447701858697</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0108</id>
+    <status>home</status>
+    <ward>HOME</ward>
+    <site>WGH</site>
+    <episode>E-1108</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Ioan</first_name>
+    <last_name>Lewis</last_name>
+    <nhs_number>400 855 2529</nhs_number>
+    <date_of_birth>1996-01-01</date_of_birth>
+    <postcode>SY23 1EL</postcode>
+    <email>Ioan.Lewis.108@example.nhs.uk</email>
+    <phone>+447701876068</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0109</id>
+    <status>held</status>
+    <ward>A&amp;E</ward>
+    <site>BGH</site>
+    <episode>E-1109</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Catrin</first_name>
+    <last_name>Hughes</last_name>
+    <nhs_number>400 863 1712</nhs_number>
+    <date_of_birth>1997-02-02</date_of_birth>
+    <postcode>LD1 2FM</postcode>
+    <email>Catrin.Hughes.109@example.nhs.uk</email>
+    <phone>+447701893439</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0110</id>
+    <status>approved</status>
+    <ward>Ward 1</ward>
+    <site>UHW</site>
+    <episode>E-1110</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Owain</first_name>
+    <last_name>Morgan</last_name>
+    <nhs_number>400 871 0906</nhs_number>
+    <date_of_birth>1998-03-03</date_of_birth>
+    <postcode>HR3 3GN</postcode>
+    <email>Owain.Morgan.110@example.nhs.uk</email>
+    <phone>+447701910810</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0111</id>
+    <status>declined</status>
+    <ward>Ward 2</ward>
+    <site>Morriston</site>
+    <episode>E-1111</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Eleri</first_name>
+    <last_name>Griffiths</last_name>
+    <nhs_number>400 879 0098</nhs_number>
+    <date_of_birth>1999-04-04</date_of_birth>
+    <postcode>NP44 4HO</postcode>
+    <email>Eleri.Griffiths.111@example.nhs.uk</email>
+    <phone>+447701928181</phone>
+    <lastUpdated>2026-08-12T12:23:14.176Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0112</id>
+    <status>in_ed</status>
+    <ward>Ward 3</ward>
+    <site>Singleton</site>
+    <episode>E-1112</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Dafydd</first_name>
+    <last_name>Edwards</last_name>
+    <nhs_number>400 887 0598</nhs_number>
+    <date_of_birth>1944-05-05</date_of_birth>
+    <postcode>CF10 5IP</postcode>
+    <email>Dafydd.Edwards.112@example.nhs.uk</email>
+    <phone>+447701945552</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0113</id>
+    <status>discharged</status>
+    <ward>Ward 4</ward>
+    <site>GGH</site>
+    <episode>E-1113</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Megan</first_name>
+    <last_name>Owen</last_name>
+    <nhs_number>400 894 8473</nhs_number>
+    <date_of_birth>1945-06-06</date_of_birth>
+    <postcode>SA1 6JQ</postcode>
+    <email>Megan.Owen.113@example.nhs.uk</email>
+    <phone>+447701962923</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0114</id>
+    <status>waiting</status>
+    <ward>Ward 5</ward>
+    <site>WGH</site>
+    <episode>E-1114</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Hywel</first_name>
+    <last_name>Price</last_name>
+    <nhs_number>400 902 7665</nhs_number>
+    <date_of_birth>1946-07-07</date_of_birth>
+    <postcode>NP20 7KR</postcode>
+    <email>Hywel.Price.114@example.nhs.uk</email>
+    <phone>+447701980294</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0115</id>
+    <status>transferred</status>
+    <ward>Ward 6</ward>
+    <site>BGH</site>
+    <episode>E-1115</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Siân</first_name>
+    <last_name>Phillips</last_name>
+    <nhs_number>400 910 6859</nhs_number>
+    <date_of_birth>1947-08-08</date_of_birth>
+    <postcode>LL57 8LS</postcode>
+    <email>Siân.Phillips.115@example.nhs.uk</email>
+    <phone>+447701997665</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0116</id>
+    <status>home</status>
+    <ward>Ward 7</ward>
+    <site>UHW</site>
+    <episode>E-1116</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Gareth</first_name>
+    <last_name>Powell</last_name>
+    <nhs_number>400 918 6046</nhs_number>
+    <date_of_birth>1948-09-09</date_of_birth>
+    <postcode>SY23 9MT</postcode>
+    <email>Gareth.Powell.116@example.nhs.uk</email>
+    <phone>+447702015036</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0117</id>
+    <status>held</status>
+    <ward>MAU</ward>
+    <site>Morriston</site>
+    <episode>E-1117</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Lowri</first_name>
+    <last_name>Jones</last_name>
+    <nhs_number>400 926 6546</nhs_number>
+    <date_of_birth>1949-10-10</date_of_birth>
+    <postcode>LD1 1NU</postcode>
+    <email>Lowri.Jones.117@example.nhs.uk</email>
+    <phone>+447702032407</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0118</id>
+    <status>approved</status>
+    <ward>Resus</ward>
+    <site>Singleton</site>
+    <episode>E-1118</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Alun</first_name>
+    <last_name>Williams</last_name>
+    <nhs_number>400 934 4423</nhs_number>
+    <date_of_birth>1950-11-11</date_of_birth>
+    <postcode>HR3 2OV</postcode>
+    <email>Alun.Williams.118@example.nhs.uk</email>
+    <phone>+447702049778</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0119</id>
+    <status>declined</status>
+    <ward>OPD</ward>
+    <site>GGH</site>
+    <episode>E-1119</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Bethan</first_name>
+    <last_name>Davies</last_name>
+    <nhs_number>400 942 3617</nhs_number>
+    <date_of_birth>1951-12-12</date_of_birth>
+    <postcode>NP44 3PW</postcode>
+    <email>Bethan.Davies.119@example.nhs.uk</email>
+    <phone>+447702067149</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0120</id>
+    <status>in_ed</status>
+    <ward>Discharge Lounge</ward>
+    <site>WGH</site>
+    <episode>E-1120</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Gwen</first_name>
+    <last_name>Evans</last_name>
+    <nhs_number>400 950 2800</nhs_number>
+    <date_of_birth>1952-01-13</date_of_birth>
+    <postcode>CF10 4QX</postcode>
+    <email>Gwen.Evans.120@example.nhs.uk</email>
+    <phone>+447702084520</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0121</id>
+    <status>discharged</status>
+    <ward>AE01</ward>
+    <site>BGH</site>
+    <episode>E-1121</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Rhys</first_name>
+    <last_name>Thomas</last_name>
+    <nhs_number>400 958 1999</nhs_number>
+    <date_of_birth>1953-02-14</date_of_birth>
+    <postcode>SA1 5RY</postcode>
+    <email>Rhys.Thomas.121@example.nhs.uk</email>
+    <phone>+447702101891</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0122</id>
+    <status>waiting</status>
+    <ward>HOME</ward>
+    <site>UHW</site>
+    <episode>E-1122</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Anwen</first_name>
+    <last_name>Roberts</last_name>
+    <nhs_number>400 966 1186</nhs_number>
+    <date_of_birth>1954-03-15</date_of_birth>
+    <postcode>NP20 6SZ</postcode>
+    <email>Anwen.Roberts.122@example.nhs.uk</email>
+    <phone>+447702119262</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0123</id>
+    <status>transferred</status>
+    <ward>A&amp;E</ward>
+    <site>Morriston</site>
+    <episode>E-1123</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Ioan</first_name>
+    <last_name>Lewis</last_name>
+    <nhs_number>400 974 1686</nhs_number>
+    <date_of_birth>1955-04-16</date_of_birth>
+    <postcode>LL57 7TA</postcode>
+    <email>Ioan.Lewis.123@example.nhs.uk</email>
+    <phone>+447702136633</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0124</id>
+    <status>home</status>
+    <ward>Ward 1</ward>
+    <site>Singleton</site>
+    <episode>E-1124</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Catrin</first_name>
+    <last_name>Hughes</last_name>
+    <nhs_number>400 981 9561</nhs_number>
+    <date_of_birth>1956-05-17</date_of_birth>
+    <postcode>SY23 8UB</postcode>
+    <email>Catrin.Hughes.124@example.nhs.uk</email>
+    <phone>+447702154004</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0125</id>
+    <status>held</status>
+    <ward>Ward 2</ward>
+    <site>GGH</site>
+    <episode>E-1125</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Owain</first_name>
+    <last_name>Morgan</last_name>
+    <nhs_number>400 989 8755</nhs_number>
+    <date_of_birth>1957-06-18</date_of_birth>
+    <postcode>LD1 9VC</postcode>
+    <email>Owain.Morgan.125@example.nhs.uk</email>
+    <phone>+447702171375</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0126</id>
+    <status>approved</status>
+    <ward>Ward 3</ward>
+    <site>WGH</site>
+    <episode>E-1126</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Eleri</first_name>
+    <last_name>Griffiths</last_name>
+    <nhs_number>400 997 7949</nhs_number>
+    <date_of_birth>1958-07-19</date_of_birth>
+    <postcode>HR3 1WD</postcode>
+    <email>Eleri.Griffiths.126@example.nhs.uk</email>
+    <phone>+447702188746</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0127</id>
+    <status>declined</status>
+    <ward>Ward 4</ward>
+    <site>BGH</site>
+    <episode>E-1127</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Dafydd</first_name>
+    <last_name>Edwards</last_name>
+    <nhs_number>401 005 7130</nhs_number>
+    <date_of_birth>1959-08-20</date_of_birth>
+    <postcode>NP44 2XE</postcode>
+    <email>Dafydd.Edwards.127@example.nhs.uk</email>
+    <phone>+447702206117</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0128</id>
+    <status>in_ed</status>
+    <ward>Ward 5</ward>
+    <site>UHW</site>
+    <episode>E-1128</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Megan</first_name>
+    <last_name>Owen</last_name>
+    <nhs_number>401 013 6324</nhs_number>
+    <date_of_birth>1960-09-21</date_of_birth>
+    <postcode>CF10 3YF</postcode>
+    <email>Megan.Owen.128@example.nhs.uk</email>
+    <phone>+447702223488</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0129</id>
+    <status>discharged</status>
+    <ward>Ward 6</ward>
+    <site>Morriston</site>
+    <episode>E-1129</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Hywel</first_name>
+    <last_name>Price</last_name>
+    <nhs_number>401 021 5518</nhs_number>
+    <date_of_birth>1961-10-22</date_of_birth>
+    <postcode>SA1 4ZG</postcode>
+    <email>Hywel.Price.129@example.nhs.uk</email>
+    <phone>+447702240859</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0130</id>
+    <status>waiting</status>
+    <ward>Ward 7</ward>
+    <site>Singleton</site>
+    <episode>E-1130</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Siân</first_name>
+    <last_name>Phillips</last_name>
+    <nhs_number>401 029 4701</nhs_number>
+    <date_of_birth>1962-11-23</date_of_birth>
+    <postcode>NP20 5AH</postcode>
+    <email>Siân.Phillips.130@example.nhs.uk</email>
+    <phone>+447702258230</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0131</id>
+    <status>transferred</status>
+    <ward>MAU</ward>
+    <site>GGH</site>
+    <episode>E-1131</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Gareth</first_name>
+    <last_name>Powell</last_name>
+    <nhs_number>401 037 5205</nhs_number>
+    <date_of_birth>1963-12-24</date_of_birth>
+    <postcode>LL57 6BI</postcode>
+    <email>Gareth.Powell.131@example.nhs.uk</email>
+    <phone>+447702275601</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0132</id>
+    <status>home</status>
+    <ward>Resus</ward>
+    <site>WGH</site>
+    <episode>E-1132</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Lowri</first_name>
+    <last_name>Jones</last_name>
+    <nhs_number>401 045 3087</nhs_number>
+    <date_of_birth>1964-01-25</date_of_birth>
+    <postcode>SY23 7CJ</postcode>
+    <email>Lowri.Jones.132@example.nhs.uk</email>
+    <phone>+447702292972</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0133</id>
+    <status>held</status>
+    <ward>OPD</ward>
+    <site>BGH</site>
+    <episode>E-1133</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Alun</first_name>
+    <last_name>Williams</last_name>
+    <nhs_number>401 053 2270</nhs_number>
+    <date_of_birth>1965-02-26</date_of_birth>
+    <postcode>LD1 8DK</postcode>
+    <email>Alun.Williams.133@example.nhs.uk</email>
+    <phone>+447702310343</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0134</id>
+    <status>approved</status>
+    <ward>Discharge Lounge</ward>
+    <site>UHW</site>
+    <episode>E-1134</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Bethan</first_name>
+    <last_name>Davies</last_name>
+    <nhs_number>401 061 1464</nhs_number>
+    <date_of_birth>1966-03-27</date_of_birth>
+    <postcode>HR3 9EL</postcode>
+    <email>Bethan.Davies.134@example.nhs.uk</email>
+    <phone>+447702327714</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0135</id>
+    <status>declined</status>
+    <ward>AE01</ward>
+    <site>Morriston</site>
+    <episode>E-1135</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Gwen</first_name>
+    <last_name>Evans</last_name>
+    <nhs_number>401 069 0658</nhs_number>
+    <date_of_birth>1967-04-01</date_of_birth>
+    <postcode>NP44 1FM</postcode>
+    <email>Gwen.Evans.135@example.nhs.uk</email>
+    <phone>+447702345085</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0136</id>
+    <status>in_ed</status>
+    <ward>HOME</ward>
+    <site>Singleton</site>
+    <episode>E-1136</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Rhys</first_name>
+    <last_name>Thomas</last_name>
+    <nhs_number>401 077 1151</nhs_number>
+    <date_of_birth>1968-05-02</date_of_birth>
+    <postcode>CF10 2GN</postcode>
+    <email>Rhys.Thomas.136@example.nhs.uk</email>
+    <phone>+447702362456</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0137</id>
+    <status>discharged</status>
+    <ward>A&amp;E</ward>
+    <site>GGH</site>
+    <episode>E-1137</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Anwen</first_name>
+    <last_name>Roberts</last_name>
+    <nhs_number>401 084 9037</nhs_number>
+    <date_of_birth>1969-06-03</date_of_birth>
+    <postcode>SA1 3HO</postcode>
+    <email>Anwen.Roberts.137@example.nhs.uk</email>
+    <phone>+447702379827</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0138</id>
+    <status>waiting</status>
+    <ward>Ward 1</ward>
+    <site>WGH</site>
+    <episode>E-1138</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Ioan</first_name>
+    <last_name>Lewis</last_name>
+    <nhs_number>401 092 8220</nhs_number>
+    <date_of_birth>1970-07-04</date_of_birth>
+    <postcode>NP20 4IP</postcode>
+    <email>Ioan.Lewis.138@example.nhs.uk</email>
+    <phone>+447702397198</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0139</id>
+    <status>transferred</status>
+    <ward>Ward 2</ward>
+    <site>BGH</site>
+    <episode>E-1139</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Catrin</first_name>
+    <last_name>Hughes</last_name>
+    <nhs_number>401 100 7412</nhs_number>
+    <date_of_birth>1971-08-05</date_of_birth>
+    <postcode>LL57 5JQ</postcode>
+    <email>Catrin.Hughes.139@example.nhs.uk</email>
+    <phone>+447702414569</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0140</id>
+    <status>home</status>
+    <ward>Ward 3</ward>
+    <site>UHW</site>
+    <episode>E-1140</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Owain</first_name>
+    <last_name>Morgan</last_name>
+    <nhs_number>401 108 6606</nhs_number>
+    <date_of_birth>1972-09-06</date_of_birth>
+    <postcode>SY23 6KR</postcode>
+    <email>Owain.Morgan.140@example.nhs.uk</email>
+    <phone>+447702431940</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0141</id>
+    <status>held</status>
+    <ward>Ward 4</ward>
+    <site>Morriston</site>
+    <episode>E-1141</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Eleri</first_name>
+    <last_name>Griffiths</last_name>
+    <nhs_number>401 116 5794</nhs_number>
+    <date_of_birth>1973-10-07</date_of_birth>
+    <postcode>LD1 7LS</postcode>
+    <email>Eleri.Griffiths.141@example.nhs.uk</email>
+    <phone>+447702449311</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0142</id>
+    <status>approved</status>
+    <ward>Ward 5</ward>
+    <site>Singleton</site>
+    <episode>E-1142</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Dafydd</first_name>
+    <last_name>Edwards</last_name>
+    <nhs_number>401 124 4988</nhs_number>
+    <date_of_birth>1974-11-08</date_of_birth>
+    <postcode>HR3 8MT</postcode>
+    <email>Dafydd.Edwards.142@example.nhs.uk</email>
+    <phone>+447702466682</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0143</id>
+    <status>declined</status>
+    <ward>Ward 6</ward>
+    <site>GGH</site>
+    <episode>E-1143</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Megan</first_name>
+    <last_name>Owen</last_name>
+    <nhs_number>401 132 4175</nhs_number>
+    <date_of_birth>1975-12-09</date_of_birth>
+    <postcode>NP44 9NU</postcode>
+    <email>Megan.Owen.143@example.nhs.uk</email>
+    <phone>+447702484053</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0144</id>
+    <status>in_ed</status>
+    <ward>Ward 7</ward>
+    <site>WGH</site>
+    <episode>E-1144</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Hywel</first_name>
+    <last_name>Price</last_name>
+    <nhs_number>401 140 3369</nhs_number>
+    <date_of_birth>1976-01-10</date_of_birth>
+    <postcode>CF10 1OV</postcode>
+    <email>Hywel.Price.144@example.nhs.uk</email>
+    <phone>+447702501424</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0145</id>
+    <status>discharged</status>
+    <ward>MAU</ward>
+    <site>BGH</site>
+    <episode>E-1145</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Siân</first_name>
+    <last_name>Phillips</last_name>
+    <nhs_number>401 148 2552</nhs_number>
+    <date_of_birth>1977-02-11</date_of_birth>
+    <postcode>SA1 2PW</postcode>
+    <email>Siân.Phillips.145@example.nhs.uk</email>
+    <phone>+447702518795</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0146</id>
+    <status>waiting</status>
+    <ward>Resus</ward>
+    <site>UHW</site>
+    <episode>E-1146</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Gareth</first_name>
+    <last_name>Powell</last_name>
+    <nhs_number>401 156 1746</nhs_number>
+    <date_of_birth>1978-03-12</date_of_birth>
+    <postcode>NP20 3QX</postcode>
+    <email>Gareth.Powell.146@example.nhs.uk</email>
+    <phone>+447702536166</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0147</id>
+    <status>transferred</status>
+    <ward>OPD</ward>
+    <site>Morriston</site>
+    <episode>E-1147</episode>
+    <pathway>emergency</pathway>
+    <board>swansea_bay</board>
+    <first_name>Lowri</first_name>
+    <last_name>Jones</last_name>
+    <nhs_number>401 164 3556</nhs_number>
+    <date_of_birth>1979-04-13</date_of_birth>
+    <postcode>LL57 4RY</postcode>
+    <email>Lowri.Jones.147@example.nhs.uk</email>
+    <phone>+447702553537</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0148</id>
+    <status>home</status>
+    <ward>Discharge Lounge</ward>
+    <site>Singleton</site>
+    <episode>E-1148</episode>
+    <pathway>elective</pathway>
+    <board>hywel_dda</board>
+    <first_name>Alun</first_name>
+    <last_name>Williams</last_name>
+    <nhs_number>401 172 0127</nhs_number>
+    <date_of_birth>1980-05-14</date_of_birth>
+    <postcode>SY23 5SZ</postcode>
+    <email>Alun.Williams.148@example.nhs.uk</email>
+    <phone>+447702570908</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0149</id>
+    <status>held</status>
+    <ward>AE01</ward>
+    <site>GGH</site>
+    <episode>E-1149</episode>
+    <pathway>emergency</pathway>
+    <board>cardiff_vale</board>
+    <first_name>Bethan</first_name>
+    <last_name>Davies</last_name>
+    <nhs_number>401 179 9319</nhs_number>
+    <date_of_birth>1981-06-15</date_of_birth>
+    <postcode>LD1 6TA</postcode>
+    <email>Bethan.Davies.149@example.nhs.uk</email>
+    <phone>+447702588279</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+  <patient>
+    <id>X-0150</id>
+    <status>approved</status>
+    <ward>HOME</ward>
+    <site>WGH</site>
+    <episode>E-1150</episode>
+    <pathway>elective</pathway>
+    <board>cwm_taf</board>
+    <first_name>Gwen</first_name>
+    <last_name>Evans</last_name>
+    <nhs_number>401 187 8502</nhs_number>
+    <date_of_birth>1982-07-16</date_of_birth>
+    <postcode>HR3 7UB</postcode>
+    <email>Gwen.Evans.150@example.nhs.uk</email>
+    <phone>+447702605650</phone>
+    <lastUpdated>2026-08-12T12:23:14.177Z</lastUpdated>
+  </patient>
+</patients>

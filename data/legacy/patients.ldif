@@ -1,0 +1,2251 @@
+# LDIF export
+
+# Record L-0001
+dn: uid=L-0001,ou=patients,o=nhs-test
+uid: L-0001
+status: discharged
+ward: Ward 4
+site: BGH
+episode: E-1001
+givenName: Rhys
+sn: Thomas
+nhsNumber: 400 007 9190
+dateOfBirth: 1945-02-02
+postalCode: SA1 2BI
+mail: Rhys.Thomas.1@example.nhs.uk
+telephoneNumber: +447700017371
+
+# Record L-0002
+dn: uid=L-0002,ou=patients,o=nhs-test
+uid: L-0002
+status: waiting
+ward: Ward 5
+site: UHW
+episode: E-1002
+givenName: Anwen
+sn: Roberts
+nhsNumber: 400 015 8384
+dateOfBirth: 1946-03-03
+postalCode: NP20 3CJ
+mail: Anwen.Roberts.2@example.nhs.uk
+telephoneNumber: +447700034742
+
+# Record L-0003
+dn: uid=L-0003,ou=patients,o=nhs-test
+uid: L-0003
+status: transferred
+ward: Ward 6
+site: Morriston
+episode: E-1003
+givenName: Ioan
+sn: Lewis
+nhsNumber: 400 023 7578
+dateOfBirth: 1947-04-04
+postalCode: LL57 4DK
+mail: Ioan.Lewis.3@example.nhs.uk
+telephoneNumber: +447700052113
+
+# Record L-0004
+dn: uid=L-0004,ou=patients,o=nhs-test
+uid: L-0004
+status: home
+ward: Ward 7
+site: Singleton
+episode: E-1004
+givenName: Catrin
+sn: Hughes
+nhsNumber: 400 031 6761
+dateOfBirth: 1948-05-05
+postalCode: SY23 5EL
+mail: Catrin.Hughes.4@example.nhs.uk
+telephoneNumber: +447700069484
+
+# Record L-0005
+dn: uid=L-0005,ou=patients,o=nhs-test
+uid: L-0005
+status: held
+ward: MAU
+site: GGH
+episode: E-1005
+givenName: Owain
+sn: Morgan
+nhsNumber: 400 039 5955
+dateOfBirth: 1949-06-06
+postalCode: LD1 6FM
+mail: Owain.Morgan.5@example.nhs.uk
+telephoneNumber: +447700086855
+
+# Record L-0006
+dn: uid=L-0006,ou=patients,o=nhs-test
+uid: L-0006
+status: approved
+ward: Resus
+site: WGH
+episode: E-1006
+givenName: Eleri
+sn: Griffiths
+nhsNumber: 400 047 5142
+dateOfBirth: 1950-07-07
+postalCode: HR3 7GN
+mail: Eleri.Griffiths.6@example.nhs.uk
+telephoneNumber: +447700104226
+
+# Record L-0007
+dn: uid=L-0007,ou=patients,o=nhs-test
+uid: L-0007
+status: declined
+ward: OPD
+site: BGH
+episode: E-1007
+givenName: Dafydd
+sn: Edwards
+nhsNumber: 400 055 4336
+dateOfBirth: 1951-08-08
+postalCode: NP44 8HO
+mail: Dafydd.Edwards.7@example.nhs.uk
+telephoneNumber: +447700121597
+
+# Record L-0008
+dn: uid=L-0008,ou=patients,o=nhs-test
+uid: L-0008
+status: in_ed
+ward: Discharge Lounge
+site: UHW
+episode: E-1008
+givenName: Megan
+sn: Owen
+nhsNumber: 400 063 4836
+dateOfBirth: 1952-09-09
+postalCode: CF10 9IP
+mail: Megan.Owen.8@example.nhs.uk
+telephoneNumber: +447700138968
+
+# Record L-0009
+dn: uid=L-0009,ou=patients,o=nhs-test
+uid: L-0009
+status: discharged
+ward: AE01
+site: Morriston
+episode: E-1009
+givenName: Hywel
+sn: Price
+nhsNumber: 400 071 2713
+dateOfBirth: 1953-10-10
+postalCode: SA1 1JQ
+mail: Hywel.Price.9@example.nhs.uk
+telephoneNumber: +447700156339
+
+# Record L-0010
+dn: uid=L-0010,ou=patients,o=nhs-test
+uid: L-0010
+status: waiting
+ward: HOME
+site: Singleton
+episode: E-1010
+givenName: Siân
+sn: Phillips
+nhsNumber: 400 079 1907
+dateOfBirth: 1954-11-11
+postalCode: NP20 2KR
+mail: Siân.Phillips.10@example.nhs.uk
+telephoneNumber: +447700173710
+
+# Record L-0011
+dn: uid=L-0011,ou=patients,o=nhs-test
+uid: L-0011
+status: transferred
+ward: A&E
+site: GGH
+episode: E-1011
+givenName: Gareth
+sn: Powell
+nhsNumber: 400 087 1099
+dateOfBirth: 1955-12-12
+postalCode: LL57 3LS
+mail: Gareth.Powell.11@example.nhs.uk
+telephoneNumber: +447700191081
+
+# Record L-0012
+dn: uid=L-0012,ou=patients,o=nhs-test
+uid: L-0012
+status: home
+ward: Ward 1
+site: WGH
+episode: E-1012
+givenName: Lowri
+sn: Jones
+nhsNumber: 400 095 0282
+dateOfBirth: 1956-01-13
+postalCode: SY23 4MT
+mail: Lowri.Jones.12@example.nhs.uk
+telephoneNumber: +447700208452
+
+# Record L-0013
+dn: uid=L-0013,ou=patients,o=nhs-test
+uid: L-0013
+status: held
+ward: Ward 2
+site: BGH
+episode: E-1013
+givenName: Alun
+sn: Williams
+nhsNumber: 400 102 9472
+dateOfBirth: 1957-02-14
+postalCode: LD1 5NU
+mail: Alun.Williams.13@example.nhs.uk
+telephoneNumber: +447700225823
+
+# Record L-0014
+dn: uid=L-0014,ou=patients,o=nhs-test
+uid: L-0014
+status: approved
+ward: Ward 3
+site: UHW
+episode: E-1014
+givenName: Bethan
+sn: Davies
+nhsNumber: 400 110 8666
+dateOfBirth: 1958-03-15
+postalCode: HR3 6OV
+mail: Bethan.Davies.14@example.nhs.uk
+telephoneNumber: +447700243194
+
+# Record L-0015
+dn: uid=L-0015,ou=patients,o=nhs-test
+uid: L-0015
+status: declined
+ward: Ward 4
+site: Morriston
+episode: E-1015
+givenName: Gwen
+sn: Evans
+nhsNumber: 400 119 0478
+dateOfBirth: 1959-04-16
+postalCode: NP44 7PW
+mail: Gwen.Evans.15@example.nhs.uk
+telephoneNumber: +447700260565
+
+# Record L-0016
+dn: uid=L-0016,ou=patients,o=nhs-test
+uid: L-0016
+status: in_ed
+ward: Ward 5
+site: Singleton
+episode: E-1016
+givenName: Rhys
+sn: Thomas
+nhsNumber: 400 126 7047
+dateOfBirth: 1960-05-17
+postalCode: CF10 8QX
+mail: Rhys.Thomas.16@example.nhs.uk
+telephoneNumber: +447700277936
+
+# Record L-0017
+dn: uid=L-0017,ou=patients,o=nhs-test
+uid: L-0017
+status: discharged
+ward: Ward 6
+site: GGH
+episode: E-1017
+givenName: Anwen
+sn: Roberts
+nhsNumber: 400 134 6230
+dateOfBirth: 1961-06-18
+postalCode: SA1 9RY
+mail: Anwen.Roberts.17@example.nhs.uk
+telephoneNumber: +447700295307
+
+# Record L-0018
+dn: uid=L-0018,ou=patients,o=nhs-test
+uid: L-0018
+status: waiting
+ward: Ward 7
+site: WGH
+episode: E-1018
+givenName: Ioan
+sn: Lewis
+nhsNumber: 400 142 5424
+dateOfBirth: 1962-07-19
+postalCode: NP20 1SZ
+mail: Ioan.Lewis.18@example.nhs.uk
+telephoneNumber: +447700312678
+
+# Record L-0019
+dn: uid=L-0019,ou=patients,o=nhs-test
+uid: L-0019
+status: transferred
+ward: MAU
+site: BGH
+episode: E-1019
+givenName: Catrin
+sn: Hughes
+nhsNumber: 400 150 4618
+dateOfBirth: 1963-08-20
+postalCode: LL57 2TA
+mail: Catrin.Hughes.19@example.nhs.uk
+telephoneNumber: +447700330049
+
+# Record L-0020
+dn: uid=L-0020,ou=patients,o=nhs-test
+uid: L-0020
+status: home
+ward: Resus
+site: UHW
+episode: E-1020
+givenName: Owain
+sn: Morgan
+nhsNumber: 400 158 3801
+dateOfBirth: 1964-09-21
+postalCode: SY23 3UB
+mail: Owain.Morgan.20@example.nhs.uk
+telephoneNumber: +447700347420
+
+# Record L-0021
+dn: uid=L-0021,ou=patients,o=nhs-test
+uid: L-0021
+status: held
+ward: OPD
+site: Morriston
+episode: E-1021
+givenName: Eleri
+sn: Griffiths
+nhsNumber: 400 166 4305
+dateOfBirth: 1965-10-22
+postalCode: LD1 4VC
+mail: Eleri.Griffiths.21@example.nhs.uk
+telephoneNumber: +447700364791
+
+# Record L-0022
+dn: uid=L-0022,ou=patients,o=nhs-test
+uid: L-0022
+status: approved
+ward: Discharge Lounge
+site: Singleton
+episode: E-1022
+givenName: Dafydd
+sn: Edwards
+nhsNumber: 400 174 2187
+dateOfBirth: 1966-11-23
+postalCode: HR3 5WD
+mail: Dafydd.Edwards.22@example.nhs.uk
+telephoneNumber: +447700382162
+
+# Record L-0023
+dn: uid=L-0023,ou=patients,o=nhs-test
+uid: L-0023
+status: declined
+ward: AE01
+site: GGH
+episode: E-1023
+givenName: Megan
+sn: Owen
+nhsNumber: 400 182 1370
+dateOfBirth: 1967-12-24
+postalCode: NP44 6XE
+mail: Megan.Owen.23@example.nhs.uk
+telephoneNumber: +447700399533
+
+# Record L-0024
+dn: uid=L-0024,ou=patients,o=nhs-test
+uid: L-0024
+status: in_ed
+ward: HOME
+site: WGH
+episode: E-1024
+givenName: Hywel
+sn: Price
+nhsNumber: 400 190 0564
+dateOfBirth: 1968-01-25
+postalCode: CF10 7YF
+mail: Hywel.Price.24@example.nhs.uk
+telephoneNumber: +447700416904
+
+# Record L-0025
+dn: uid=L-0025,ou=patients,o=nhs-test
+uid: L-0025
+status: discharged
+ward: A&E
+site: BGH
+episode: E-1025
+givenName: Siân
+sn: Phillips
+nhsNumber: 400 197 9756
+dateOfBirth: 1969-02-26
+postalCode: SA1 8ZG
+mail: Siân.Phillips.25@example.nhs.uk
+telephoneNumber: +447700434275
+
+# Record L-0026
+dn: uid=L-0026,ou=patients,o=nhs-test
+uid: L-0026
+status: waiting
+ward: Ward 1
+site: UHW
+episode: E-1026
+givenName: Gareth
+sn: Powell
+nhsNumber: 400 205 8948
+dateOfBirth: 1970-03-27
+postalCode: NP20 9AH
+mail: Gareth.Powell.26@example.nhs.uk
+telephoneNumber: +447700451646
+
+# Record L-0027
+dn: uid=L-0027,ou=patients,o=nhs-test
+uid: L-0027
+status: transferred
+ward: Ward 2
+site: Morriston
+episode: E-1027
+givenName: Lowri
+sn: Jones
+nhsNumber: 400 213 8135
+dateOfBirth: 1971-04-01
+postalCode: LL57 1BI
+mail: Lowri.Jones.27@example.nhs.uk
+telephoneNumber: +447700469017
+
+# Record L-0028
+dn: uid=L-0028,ou=patients,o=nhs-test
+uid: L-0028
+status: home
+ward: Ward 3
+site: Singleton
+episode: E-1028
+givenName: Alun
+sn: Williams
+nhsNumber: 400 221 7329
+dateOfBirth: 1972-05-02
+postalCode: SY23 2CJ
+mail: Alun.Williams.28@example.nhs.uk
+telephoneNumber: +447700486388
+
+# Record L-0029
+dn: uid=L-0029,ou=patients,o=nhs-test
+uid: L-0029
+status: held
+ward: Ward 4
+site: GGH
+episode: E-1029
+givenName: Bethan
+sn: Davies
+nhsNumber: 400 229 6512
+dateOfBirth: 1973-06-03
+postalCode: LD1 3DK
+mail: Bethan.Davies.29@example.nhs.uk
+telephoneNumber: +447700503759
+
+# Record L-0030
+dn: uid=L-0030,ou=patients,o=nhs-test
+uid: L-0030
+status: approved
+ward: Ward 5
+site: WGH
+episode: E-1030
+givenName: Gwen
+sn: Evans
+nhsNumber: 400 237 5706
+dateOfBirth: 1974-07-04
+postalCode: HR3 4EL
+mail: Gwen.Evans.30@example.nhs.uk
+telephoneNumber: +447700521130
+
+# Record L-0031
+dn: uid=L-0031,ou=patients,o=nhs-test
+uid: L-0031
+status: declined
+ward: Ward 6
+site: BGH
+episode: E-1031
+givenName: Rhys
+sn: Thomas
+nhsNumber: 400 245 4894
+dateOfBirth: 1975-08-05
+postalCode: NP44 5FM
+mail: Rhys.Thomas.31@example.nhs.uk
+telephoneNumber: +447700538501
+
+# Record L-0032
+dn: uid=L-0032,ou=patients,o=nhs-test
+uid: L-0032
+status: in_ed
+ward: Ward 7
+site: UHW
+episode: E-1032
+givenName: Anwen
+sn: Roberts
+nhsNumber: 400 253 4081
+dateOfBirth: 1976-09-06
+postalCode: CF10 6GN
+mail: Anwen.Roberts.32@example.nhs.uk
+telephoneNumber: +447700555872
+
+# Record L-0033
+dn: uid=L-0033,ou=patients,o=nhs-test
+uid: L-0033
+status: discharged
+ward: MAU
+site: Morriston
+episode: E-1033
+givenName: Ioan
+sn: Lewis
+nhsNumber: 400 261 3275
+dateOfBirth: 1977-10-07
+postalCode: SA1 7HO
+mail: Ioan.Lewis.33@example.nhs.uk
+telephoneNumber: +447700573243
+
+# Record L-0034
+dn: uid=L-0034,ou=patients,o=nhs-test
+uid: L-0034
+status: waiting
+ward: Resus
+site: Singleton
+episode: E-1034
+givenName: Catrin
+sn: Hughes
+nhsNumber: 400 269 2469
+dateOfBirth: 1978-11-08
+postalCode: NP20 8IP
+mail: Catrin.Hughes.34@example.nhs.uk
+telephoneNumber: +447700590614
+
+# Record L-0035
+dn: uid=L-0035,ou=patients,o=nhs-test
+uid: L-0035
+status: transferred
+ward: OPD
+site: GGH
+episode: E-1035
+givenName: Owain
+sn: Morgan
+nhsNumber: 400 277 1652
+dateOfBirth: 1979-12-09
+postalCode: LL57 9JQ
+mail: Owain.Morgan.35@example.nhs.uk
+telephoneNumber: +447700607985
+
+# Record L-0036
+dn: uid=L-0036,ou=patients,o=nhs-test
+uid: L-0036
+status: home
+ward: Discharge Lounge
+site: WGH
+episode: E-1036
+givenName: Eleri
+sn: Griffiths
+nhsNumber: 400 285 0846
+dateOfBirth: 1980-01-10
+postalCode: SY23 1KR
+mail: Eleri.Griffiths.36@example.nhs.uk
+telephoneNumber: +447700625356
+
+# Record L-0037
+dn: uid=L-0037,ou=patients,o=nhs-test
+uid: L-0037
+status: held
+ward: AE01
+site: BGH
+episode: E-1037
+givenName: Dafydd
+sn: Edwards
+nhsNumber: 400 293 0033
+dateOfBirth: 1981-02-11
+postalCode: LD1 2LS
+mail: Dafydd.Edwards.37@example.nhs.uk
+telephoneNumber: +447700642727
+
+# Record L-0038
+dn: uid=L-0038,ou=patients,o=nhs-test
+uid: L-0038
+status: approved
+ward: HOME
+site: UHW
+episode: E-1038
+givenName: Megan
+sn: Owen
+nhsNumber: 400 300 9223
+dateOfBirth: 1982-03-12
+postalCode: HR3 3MT
+mail: Megan.Owen.38@example.nhs.uk
+telephoneNumber: +447700660098
+
+# Record L-0039
+dn: uid=L-0039,ou=patients,o=nhs-test
+uid: L-0039
+status: declined
+ward: A&E
+site: Morriston
+episode: E-1039
+givenName: Hywel
+sn: Price
+nhsNumber: 400 308 8417
+dateOfBirth: 1983-04-13
+postalCode: NP44 4NU
+mail: Hywel.Price.39@example.nhs.uk
+telephoneNumber: +447700677469
+
+# Record L-0040
+dn: uid=L-0040,ou=patients,o=nhs-test
+uid: L-0040
+status: in_ed
+ward: Ward 1
+site: Singleton
+episode: E-1040
+givenName: Siân
+sn: Phillips
+nhsNumber: 400 316 7600
+dateOfBirth: 1984-05-14
+postalCode: CF10 5OV
+mail: Siân.Phillips.40@example.nhs.uk
+telephoneNumber: +447700694840
+
+# Record L-0041
+dn: uid=L-0041,ou=patients,o=nhs-test
+uid: L-0041
+status: discharged
+ward: Ward 2
+site: GGH
+episode: E-1041
+givenName: Gareth
+sn: Powell
+nhsNumber: 400 324 6799
+dateOfBirth: 1985-06-15
+postalCode: SA1 6PW
+mail: Gareth.Powell.41@example.nhs.uk
+telephoneNumber: +447700712211
+
+# Record L-0042
+dn: uid=L-0042,ou=patients,o=nhs-test
+uid: L-0042
+status: waiting
+ward: Ward 3
+site: WGH
+episode: E-1042
+givenName: Lowri
+sn: Jones
+nhsNumber: 400 332 5982
+dateOfBirth: 1986-07-16
+postalCode: NP20 7QX
+mail: Lowri.Jones.42@example.nhs.uk
+telephoneNumber: +447700729582
+
+# Record L-0043
+dn: uid=L-0043,ou=patients,o=nhs-test
+uid: L-0043
+status: transferred
+ward: Ward 4
+site: BGH
+episode: E-1043
+givenName: Alun
+sn: Williams
+nhsNumber: 400 340 6486
+dateOfBirth: 1987-08-17
+postalCode: LL57 8RY
+mail: Alun.Williams.43@example.nhs.uk
+telephoneNumber: +447700746953
+
+# Record L-0044
+dn: uid=L-0044,ou=patients,o=nhs-test
+uid: L-0044
+status: home
+ward: Ward 5
+site: UHW
+episode: E-1044
+givenName: Bethan
+sn: Davies
+nhsNumber: 400 348 4363
+dateOfBirth: 1988-09-18
+postalCode: SY23 9SZ
+mail: Bethan.Davies.44@example.nhs.uk
+telephoneNumber: +447700764324
+
+# Record L-0045
+dn: uid=L-0045,ou=patients,o=nhs-test
+uid: L-0045
+status: held
+ward: Ward 6
+site: Morriston
+episode: E-1045
+givenName: Gwen
+sn: Evans
+nhsNumber: 400 356 3557
+dateOfBirth: 1989-10-19
+postalCode: LD1 1TA
+mail: Gwen.Evans.45@example.nhs.uk
+telephoneNumber: +447700781695
+
+# Record L-0046
+dn: uid=L-0046,ou=patients,o=nhs-test
+uid: L-0046
+status: approved
+ward: Ward 7
+site: Singleton
+episode: E-1046
+givenName: Rhys
+sn: Thomas
+nhsNumber: 400 364 2740
+dateOfBirth: 1990-11-20
+postalCode: HR3 2UB
+mail: Rhys.Thomas.46@example.nhs.uk
+telephoneNumber: +447700799066
+
+# Record L-0047
+dn: uid=L-0047,ou=patients,o=nhs-test
+uid: L-0047
+status: declined
+ward: MAU
+site: GGH
+episode: E-1047
+givenName: Anwen
+sn: Roberts
+nhsNumber: 400 372 1934
+dateOfBirth: 1991-12-21
+postalCode: NP44 3VC
+mail: Anwen.Roberts.47@example.nhs.uk
+telephoneNumber: +447700816437
+
+# Record L-0048
+dn: uid=L-0048,ou=patients,o=nhs-test
+uid: L-0048
+status: in_ed
+ward: Resus
+site: WGH
+episode: E-1048
+givenName: Ioan
+sn: Lewis
+nhsNumber: 400 380 1121
+dateOfBirth: 1992-01-22
+postalCode: CF10 4WD
+mail: Ioan.Lewis.48@example.nhs.uk
+telephoneNumber: +447700833808
+
+# Record L-0049
+dn: uid=L-0049,ou=patients,o=nhs-test
+uid: L-0049
+status: discharged
+ward: OPD
+site: BGH
+episode: E-1049
+givenName: Catrin
+sn: Hughes
+nhsNumber: 400 388 0315
+dateOfBirth: 1993-02-23
+postalCode: SA1 5XE
+mail: Catrin.Hughes.49@example.nhs.uk
+telephoneNumber: +447700851179
+
+# Record L-0050
+dn: uid=L-0050,ou=patients,o=nhs-test
+uid: L-0050
+status: waiting
+ward: Discharge Lounge
+site: UHW
+episode: E-1050
+givenName: Owain
+sn: Morgan
+nhsNumber: 400 395 9507
+dateOfBirth: 1994-03-24
+postalCode: NP20 6YF
+mail: Owain.Morgan.50@example.nhs.uk
+telephoneNumber: +447700868550
+
+# Record L-0051
+dn: uid=L-0051,ou=patients,o=nhs-test
+uid: L-0051
+status: transferred
+ward: AE01
+site: Morriston
+episode: E-1051
+givenName: Eleri
+sn: Griffiths
+nhsNumber: 400 403 8693
+dateOfBirth: 1995-04-25
+postalCode: LL57 7ZG
+mail: Eleri.Griffiths.51@example.nhs.uk
+telephoneNumber: +447700885921
+
+# Record L-0052
+dn: uid=L-0052,ou=patients,o=nhs-test
+uid: L-0052
+status: home
+ward: HOME
+site: Singleton
+episode: E-1052
+givenName: Dafydd
+sn: Edwards
+nhsNumber: 400 411 7887
+dateOfBirth: 1996-05-26
+postalCode: SY23 8AH
+mail: Dafydd.Edwards.52@example.nhs.uk
+telephoneNumber: +447700903292
+
+# Record L-0053
+dn: uid=L-0053,ou=patients,o=nhs-test
+uid: L-0053
+status: held
+ward: A&E
+site: GGH
+episode: E-1053
+givenName: Megan
+sn: Owen
+nhsNumber: 400 419 7074
+dateOfBirth: 1997-06-27
+postalCode: LD1 9BI
+mail: Megan.Owen.53@example.nhs.uk
+telephoneNumber: +447700920663
+
+# Record L-0054
+dn: uid=L-0054,ou=patients,o=nhs-test
+uid: L-0054
+status: approved
+ward: Ward 1
+site: WGH
+episode: E-1054
+givenName: Hywel
+sn: Price
+nhsNumber: 400 427 6268
+dateOfBirth: 1998-07-01
+postalCode: HR3 1CJ
+mail: Hywel.Price.54@example.nhs.uk
+telephoneNumber: +447700938034
+
+# Record L-0055
+dn: uid=L-0055,ou=patients,o=nhs-test
+uid: L-0055
+status: declined
+ward: Ward 2
+site: BGH
+episode: E-1055
+givenName: Siân
+sn: Phillips
+nhsNumber: 400 435 5451
+dateOfBirth: 1999-08-02
+postalCode: NP44 2DK
+mail: Siân.Phillips.55@example.nhs.uk
+telephoneNumber: +447700955405
+
+# Record L-0056
+dn: uid=L-0056,ou=patients,o=nhs-test
+uid: L-0056
+status: in_ed
+ward: Ward 3
+site: UHW
+episode: E-1056
+givenName: Gareth
+sn: Powell
+nhsNumber: 400 443 4645
+dateOfBirth: 1944-09-03
+postalCode: CF10 3EL
+mail: Gareth.Powell.56@example.nhs.uk
+telephoneNumber: +447700972776
+
+# Record L-0057
+dn: uid=L-0057,ou=patients,o=nhs-test
+uid: L-0057
+status: discharged
+ward: Ward 4
+site: Morriston
+episode: E-1057
+givenName: Lowri
+sn: Jones
+nhsNumber: 400 451 3839
+dateOfBirth: 1945-10-04
+postalCode: SA1 4FM
+mail: Lowri.Jones.57@example.nhs.uk
+telephoneNumber: +447700990147
+
+# Record L-0058
+dn: uid=L-0058,ou=patients,o=nhs-test
+uid: L-0058
+status: waiting
+ward: Ward 5
+site: Singleton
+episode: E-1058
+givenName: Alun
+sn: Williams
+nhsNumber: 400 459 3026
+dateOfBirth: 1946-11-05
+postalCode: NP20 5GN
+mail: Alun.Williams.58@example.nhs.uk
+telephoneNumber: +447701007518
+
+# Record L-0059
+dn: uid=L-0059,ou=patients,o=nhs-test
+uid: L-0059
+status: transferred
+ward: Ward 6
+site: GGH
+episode: E-1059
+givenName: Bethan
+sn: Davies
+nhsNumber: 400 467 3526
+dateOfBirth: 1947-12-06
+postalCode: LL57 6HO
+mail: Bethan.Davies.59@example.nhs.uk
+telephoneNumber: +447701024889
+
+# Record L-0060
+dn: uid=L-0060,ou=patients,o=nhs-test
+uid: L-0060
+status: home
+ward: Ward 7
+site: WGH
+episode: E-1060
+givenName: Gwen
+sn: Evans
+nhsNumber: 400 475 1403
+dateOfBirth: 1948-01-07
+postalCode: SY23 7IP
+mail: Gwen.Evans.60@example.nhs.uk
+telephoneNumber: +447701042260
+
+# Record L-0061
+dn: uid=L-0061,ou=patients,o=nhs-test
+uid: L-0061
+status: held
+ward: MAU
+site: BGH
+episode: E-1061
+givenName: Rhys
+sn: Thomas
+nhsNumber: 400 483 0591
+dateOfBirth: 1949-02-08
+postalCode: LD1 8JQ
+mail: Rhys.Thomas.61@example.nhs.uk
+telephoneNumber: +447701059631
+
+# Record L-0062
+dn: uid=L-0062,ou=patients,o=nhs-test
+uid: L-0062
+status: approved
+ward: Resus
+site: UHW
+episode: E-1062
+givenName: Anwen
+sn: Roberts
+nhsNumber: 400 490 9783
+dateOfBirth: 1950-03-09
+postalCode: HR3 9KR
+mail: Anwen.Roberts.62@example.nhs.uk
+telephoneNumber: +447701077002
+
+# Record L-0063
+dn: uid=L-0063,ou=patients,o=nhs-test
+uid: L-0063
+status: declined
+ward: OPD
+site: Morriston
+episode: E-1063
+givenName: Ioan
+sn: Lewis
+nhsNumber: 400 498 8977
+dateOfBirth: 1951-04-10
+postalCode: NP44 1LS
+mail: Ioan.Lewis.63@example.nhs.uk
+telephoneNumber: +447701094373
+
+# Record L-0064
+dn: uid=L-0064,ou=patients,o=nhs-test
+uid: L-0064
+status: in_ed
+ward: Discharge Lounge
+site: Singleton
+episode: E-1064
+givenName: Catrin
+sn: Hughes
+nhsNumber: 400 506 8162
+dateOfBirth: 1952-05-11
+postalCode: CF10 2MT
+mail: Catrin.Hughes.64@example.nhs.uk
+telephoneNumber: +447701111744
+
+# Record L-0065
+dn: uid=L-0065,ou=patients,o=nhs-test
+uid: L-0065
+status: discharged
+ward: AE01
+site: GGH
+episode: E-1065
+givenName: Owain
+sn: Morgan
+nhsNumber: 400 514 7356
+dateOfBirth: 1953-06-12
+postalCode: SA1 3NU
+mail: Owain.Morgan.65@example.nhs.uk
+telephoneNumber: +447701129115
+
+# Record L-0066
+dn: uid=L-0066,ou=patients,o=nhs-test
+uid: L-0066
+status: waiting
+ward: HOME
+site: WGH
+episode: E-1066
+givenName: Eleri
+sn: Griffiths
+nhsNumber: 400 522 7856
+dateOfBirth: 1954-07-13
+postalCode: NP20 4OV
+mail: Eleri.Griffiths.66@example.nhs.uk
+telephoneNumber: +447701146486
+
+# Record L-0067
+dn: uid=L-0067,ou=patients,o=nhs-test
+uid: L-0067
+status: transferred
+ward: A&E
+site: BGH
+episode: E-1067
+givenName: Dafydd
+sn: Edwards
+nhsNumber: 400 530 5733
+dateOfBirth: 1955-08-14
+postalCode: LL57 5PW
+mail: Dafydd.Edwards.67@example.nhs.uk
+telephoneNumber: +447701163857
+
+# Record L-0068
+dn: uid=L-0068,ou=patients,o=nhs-test
+uid: L-0068
+status: home
+ward: Ward 1
+site: UHW
+episode: E-1068
+givenName: Megan
+sn: Owen
+nhsNumber: 400 538 4927
+dateOfBirth: 1956-09-15
+postalCode: SY23 6QX
+mail: Megan.Owen.68@example.nhs.uk
+telephoneNumber: +447701181228
+
+# Record L-0069
+dn: uid=L-0069,ou=patients,o=nhs-test
+uid: L-0069
+status: held
+ward: Ward 2
+site: Morriston
+episode: E-1069
+givenName: Hywel
+sn: Price
+nhsNumber: 400 546 4114
+dateOfBirth: 1957-10-16
+postalCode: LD1 7RY
+mail: Hywel.Price.69@example.nhs.uk
+telephoneNumber: +447701198599
+
+# Record L-0070
+dn: uid=L-0070,ou=patients,o=nhs-test
+uid: L-0070
+status: approved
+ward: Ward 3
+site: Singleton
+episode: E-1070
+givenName: Siân
+sn: Phillips
+nhsNumber: 400 554 3308
+dateOfBirth: 1958-11-17
+postalCode: HR3 8SZ
+mail: Siân.Phillips.70@example.nhs.uk
+telephoneNumber: +447701215970
+
+# Record L-0071
+dn: uid=L-0071,ou=patients,o=nhs-test
+uid: L-0071
+status: declined
+ward: Ward 4
+site: GGH
+episode: E-1071
+givenName: Gareth
+sn: Powell
+nhsNumber: 400 562 2496
+dateOfBirth: 1959-12-18
+postalCode: NP44 9TA
+mail: Gareth.Powell.71@example.nhs.uk
+telephoneNumber: +447701233341
+
+# Record L-0072
+dn: uid=L-0072,ou=patients,o=nhs-test
+uid: L-0072
+status: in_ed
+ward: Ward 5
+site: WGH
+episode: E-1072
+givenName: Lowri
+sn: Jones
+nhsNumber: 400 570 2996
+dateOfBirth: 1960-01-19
+postalCode: CF10 1UB
+mail: Lowri.Jones.72@example.nhs.uk
+telephoneNumber: +447701250712
+
+# Record L-0073
+dn: uid=L-0073,ou=patients,o=nhs-test
+uid: L-0073
+status: discharged
+ward: Ward 6
+site: BGH
+episode: E-1073
+givenName: Alun
+sn: Williams
+nhsNumber: 400 578 0873
+dateOfBirth: 1961-02-20
+postalCode: SA1 2VC
+mail: Alun.Williams.73@example.nhs.uk
+telephoneNumber: +447701268083
+
+# Record L-0074
+dn: uid=L-0074,ou=patients,o=nhs-test
+uid: L-0074
+status: waiting
+ward: Ward 7
+site: UHW
+episode: E-1074
+givenName: Bethan
+sn: Davies
+nhsNumber: 400 586 0060
+dateOfBirth: 1962-03-21
+postalCode: NP20 3WD
+mail: Bethan.Davies.74@example.nhs.uk
+telephoneNumber: +447701285454
+
+# Record L-0075
+dn: uid=L-0075,ou=patients,o=nhs-test
+uid: L-0075
+status: transferred
+ward: MAU
+site: Morriston
+episode: E-1075
+givenName: Gwen
+sn: Evans
+nhsNumber: 400 593 9252
+dateOfBirth: 1963-04-22
+postalCode: LL57 4XE
+mail: Gwen.Evans.75@example.nhs.uk
+telephoneNumber: +447701302825
+
+# Record L-0076
+dn: uid=L-0076,ou=patients,o=nhs-test
+uid: L-0076
+status: home
+ward: Resus
+site: Singleton
+episode: E-1076
+givenName: Rhys
+sn: Thomas
+nhsNumber: 400 601 8444
+dateOfBirth: 1964-05-23
+postalCode: SY23 5YF
+mail: Rhys.Thomas.76@example.nhs.uk
+telephoneNumber: +447701320196
+
+# Record L-0077
+dn: uid=L-0077,ou=patients,o=nhs-test
+uid: L-0077
+status: held
+ward: OPD
+site: GGH
+episode: E-1077
+givenName: Anwen
+sn: Roberts
+nhsNumber: 400 609 7638
+dateOfBirth: 1965-06-24
+postalCode: LD1 6ZG
+mail: Anwen.Roberts.77@example.nhs.uk
+telephoneNumber: +447701337567
+
+# Record L-0078
+dn: uid=L-0078,ou=patients,o=nhs-test
+uid: L-0078
+status: approved
+ward: Discharge Lounge
+site: WGH
+episode: E-1078
+givenName: Ioan
+sn: Lewis
+nhsNumber: 400 617 6821
+dateOfBirth: 1966-07-25
+postalCode: HR3 7AH
+mail: Ioan.Lewis.78@example.nhs.uk
+telephoneNumber: +447701354938
+
+# Record L-0079
+dn: uid=L-0079,ou=patients,o=nhs-test
+uid: L-0079
+status: declined
+ward: AE01
+site: BGH
+episode: E-1079
+givenName: Catrin
+sn: Hughes
+nhsNumber: 400 625 6019
+dateOfBirth: 1967-08-26
+postalCode: NP44 8BI
+mail: Catrin.Hughes.79@example.nhs.uk
+telephoneNumber: +447701372309
+
+# Record L-0080
+dn: uid=L-0080,ou=patients,o=nhs-test
+uid: L-0080
+status: in_ed
+ward: HOME
+site: UHW
+episode: E-1080
+givenName: Owain
+sn: Morgan
+nhsNumber: 400 633 5202
+dateOfBirth: 1968-09-27
+postalCode: CF10 9CJ
+mail: Owain.Morgan.80@example.nhs.uk
+telephoneNumber: +447701389680
+
+# Record L-0081
+dn: uid=L-0081,ou=patients,o=nhs-test
+uid: L-0081
+status: discharged
+ward: A&E
+site: Morriston
+episode: E-1081
+givenName: Eleri
+sn: Griffiths
+nhsNumber: 400 641 4390
+dateOfBirth: 1969-10-01
+postalCode: SA1 1DK
+mail: Eleri.Griffiths.81@example.nhs.uk
+telephoneNumber: +447701407051
+
+# Record L-0082
+dn: uid=L-0082,ou=patients,o=nhs-test
+uid: L-0082
+status: waiting
+ward: Ward 1
+site: Singleton
+episode: E-1082
+givenName: Dafydd
+sn: Edwards
+nhsNumber: 400 649 3584
+dateOfBirth: 1970-11-02
+postalCode: NP20 2EL
+mail: Dafydd.Edwards.82@example.nhs.uk
+telephoneNumber: +447701424422
+
+# Record L-0083
+dn: uid=L-0083,ou=patients,o=nhs-test
+uid: L-0083
+status: transferred
+ward: Ward 2
+site: GGH
+episode: E-1083
+givenName: Megan
+sn: Owen
+nhsNumber: 400 657 2778
+dateOfBirth: 1971-12-03
+postalCode: LL57 3FM
+mail: Megan.Owen.83@example.nhs.uk
+telephoneNumber: +447701441793
+
+# Record L-0084
+dn: uid=L-0084,ou=patients,o=nhs-test
+uid: L-0084
+status: home
+ward: Ward 3
+site: WGH
+episode: E-1084
+givenName: Hywel
+sn: Price
+nhsNumber: 400 665 1961
+dateOfBirth: 1972-01-04
+postalCode: SY23 4GN
+mail: Hywel.Price.84@example.nhs.uk
+telephoneNumber: +447701459164
+
+# Record L-0085
+dn: uid=L-0085,ou=patients,o=nhs-test
+uid: L-0085
+status: held
+ward: Ward 4
+site: BGH
+episode: E-1085
+givenName: Siân
+sn: Phillips
+nhsNumber: 400 673 1159
+dateOfBirth: 1973-02-05
+postalCode: LD1 5HO
+mail: Siân.Phillips.85@example.nhs.uk
+telephoneNumber: +447701476535
+
+# Record L-0086
+dn: uid=L-0086,ou=patients,o=nhs-test
+uid: L-0086
+status: approved
+ward: Ward 5
+site: UHW
+episode: E-1086
+givenName: Gareth
+sn: Powell
+nhsNumber: 400 681 0342
+dateOfBirth: 1974-03-06
+postalCode: HR3 6IP
+mail: Gareth.Powell.86@example.nhs.uk
+telephoneNumber: +447701493906
+
+# Record L-0087
+dn: uid=L-0087,ou=patients,o=nhs-test
+uid: L-0087
+status: declined
+ward: Ward 6
+site: Morriston
+episode: E-1087
+givenName: Lowri
+sn: Jones
+nhsNumber: 400 688 9534
+dateOfBirth: 1975-04-07
+postalCode: NP44 7JQ
+mail: Lowri.Jones.87@example.nhs.uk
+telephoneNumber: +447701511277
+
+# Record L-0088
+dn: uid=L-0088,ou=patients,o=nhs-test
+uid: L-0088
+status: in_ed
+ward: Ward 7
+site: Singleton
+episode: E-1088
+givenName: Alun
+sn: Williams
+nhsNumber: 400 696 8728
+dateOfBirth: 1976-05-08
+postalCode: CF10 8KR
+mail: Alun.Williams.88@example.nhs.uk
+telephoneNumber: +447701528648
+
+# Record L-0089
+dn: uid=L-0089,ou=patients,o=nhs-test
+uid: L-0089
+status: discharged
+ward: MAU
+site: GGH
+episode: E-1089
+givenName: Bethan
+sn: Davies
+nhsNumber: 400 705 0538
+dateOfBirth: 1977-06-09
+postalCode: SA1 9LS
+mail: Bethan.Davies.89@example.nhs.uk
+telephoneNumber: +447701546019
+
+# Record L-0090
+dn: uid=L-0090,ou=patients,o=nhs-test
+uid: L-0090
+status: waiting
+ward: Resus
+site: WGH
+episode: E-1090
+givenName: Gwen
+sn: Evans
+nhsNumber: 400 712 7107
+dateOfBirth: 1978-07-10
+postalCode: NP20 1MT
+mail: Gwen.Evans.90@example.nhs.uk
+telephoneNumber: +447701563390
+
+# Record L-0091
+dn: uid=L-0091,ou=patients,o=nhs-test
+uid: L-0091
+status: transferred
+ward: OPD
+site: BGH
+episode: E-1091
+givenName: Rhys
+sn: Thomas
+nhsNumber: 400 720 6295
+dateOfBirth: 1979-08-11
+postalCode: LL57 2NU
+mail: Rhys.Thomas.91@example.nhs.uk
+telephoneNumber: +447701580761
+
+# Record L-0092
+dn: uid=L-0092,ou=patients,o=nhs-test
+uid: L-0092
+status: home
+ward: Discharge Lounge
+site: UHW
+episode: E-1092
+givenName: Anwen
+sn: Roberts
+nhsNumber: 400 728 5489
+dateOfBirth: 1980-09-12
+postalCode: SY23 3OV
+mail: Anwen.Roberts.92@example.nhs.uk
+telephoneNumber: +447701598132
+
+# Record L-0093
+dn: uid=L-0093,ou=patients,o=nhs-test
+uid: L-0093
+status: held
+ward: AE01
+site: Morriston
+episode: E-1093
+givenName: Ioan
+sn: Lewis
+nhsNumber: 400 736 4672
+dateOfBirth: 1981-10-13
+postalCode: LD1 4PW
+mail: Ioan.Lewis.93@example.nhs.uk
+telephoneNumber: +447701615503
+
+# Record L-0094
+dn: uid=L-0094,ou=patients,o=nhs-test
+uid: L-0094
+status: approved
+ward: HOME
+site: Singleton
+episode: E-1094
+givenName: Catrin
+sn: Hughes
+nhsNumber: 400 744 3866
+dateOfBirth: 1982-11-14
+postalCode: HR3 5QX
+mail: Catrin.Hughes.94@example.nhs.uk
+telephoneNumber: +447701632874
+
+# Record L-0095
+dn: uid=L-0095,ou=patients,o=nhs-test
+uid: L-0095
+status: declined
+ward: A&E
+site: GGH
+episode: E-1095
+givenName: Owain
+sn: Morgan
+nhsNumber: 400 752 3053
+dateOfBirth: 1983-12-15
+postalCode: NP44 6RY
+mail: Owain.Morgan.95@example.nhs.uk
+telephoneNumber: +447701650245
+
+# Record L-0096
+dn: uid=L-0096,ou=patients,o=nhs-test
+uid: L-0096
+status: in_ed
+ward: Ward 1
+site: WGH
+episode: E-1096
+givenName: Eleri
+sn: Griffiths
+nhsNumber: 400 760 2247
+dateOfBirth: 1984-01-16
+postalCode: CF10 7SZ
+mail: Eleri.Griffiths.96@example.nhs.uk
+telephoneNumber: +447701667616
+
+# Record L-0097
+dn: uid=L-0097,ou=patients,o=nhs-test
+uid: L-0097
+status: discharged
+ward: Ward 2
+site: BGH
+episode: E-1097
+givenName: Dafydd
+sn: Edwards
+nhsNumber: 400 768 1430
+dateOfBirth: 1985-02-17
+postalCode: SA1 8TA
+mail: Dafydd.Edwards.97@example.nhs.uk
+telephoneNumber: +447701684987
+
+# Record L-0098
+dn: uid=L-0098,ou=patients,o=nhs-test
+uid: L-0098
+status: waiting
+ward: Ward 3
+site: UHW
+episode: E-1098
+givenName: Megan
+sn: Owen
+nhsNumber: 400 776 0624
+dateOfBirth: 1986-03-18
+postalCode: NP20 9UB
+mail: Megan.Owen.98@example.nhs.uk
+telephoneNumber: +447701702358
+
+# Record L-0099
+dn: uid=L-0099,ou=patients,o=nhs-test
+uid: L-0099
+status: transferred
+ward: Ward 4
+site: Morriston
+episode: E-1099
+givenName: Hywel
+sn: Price
+nhsNumber: 400 783 9816
+dateOfBirth: 1987-04-19
+postalCode: LL57 1VC
+mail: Hywel.Price.99@example.nhs.uk
+telephoneNumber: +447701719729
+
+# Record L-0100
+dn: uid=L-0100,ou=patients,o=nhs-test
+uid: L-0100
+status: home
+ward: Ward 5
+site: Singleton
+episode: E-1100
+givenName: Siân
+sn: Phillips
+nhsNumber: 400 791 9003
+dateOfBirth: 1988-05-20
+postalCode: SY23 2WD
+mail: Siân.Phillips.100@example.nhs.uk
+telephoneNumber: +447701737100
+
+# Record L-0101
+dn: uid=L-0101,ou=patients,o=nhs-test
+uid: L-0101
+status: held
+ward: Ward 6
+site: GGH
+episode: E-1101
+givenName: Gareth
+sn: Powell
+nhsNumber: 400 799 8191
+dateOfBirth: 1989-06-21
+postalCode: LD1 3XE
+mail: Gareth.Powell.101@example.nhs.uk
+telephoneNumber: +447701754471
+
+# Record L-0102
+dn: uid=L-0102,ou=patients,o=nhs-test
+uid: L-0102
+status: approved
+ward: Ward 7
+site: WGH
+episode: E-1102
+givenName: Lowri
+sn: Jones
+nhsNumber: 400 807 7383
+dateOfBirth: 1990-07-22
+postalCode: HR3 4YF
+mail: Lowri.Jones.102@example.nhs.uk
+telephoneNumber: +447701771842
+
+# Record L-0103
+dn: uid=L-0103,ou=patients,o=nhs-test
+uid: L-0103
+status: declined
+ward: MAU
+site: BGH
+episode: E-1103
+givenName: Alun
+sn: Williams
+nhsNumber: 400 815 6577
+dateOfBirth: 1991-08-23
+postalCode: NP44 5ZG
+mail: Alun.Williams.103@example.nhs.uk
+telephoneNumber: +447701789213
+
+# Record L-0104
+dn: uid=L-0104,ou=patients,o=nhs-test
+uid: L-0104
+status: in_ed
+ward: Resus
+site: UHW
+episode: E-1104
+givenName: Bethan
+sn: Davies
+nhsNumber: 400 823 5760
+dateOfBirth: 1992-09-24
+postalCode: CF10 6AH
+mail: Bethan.Davies.104@example.nhs.uk
+telephoneNumber: +447701806584
+
+# Record L-0105
+dn: uid=L-0105,ou=patients,o=nhs-test
+uid: L-0105
+status: discharged
+ward: OPD
+site: Morriston
+episode: E-1105
+givenName: Gwen
+sn: Evans
+nhsNumber: 400 831 4954
+dateOfBirth: 1993-10-25
+postalCode: SA1 7BI
+mail: Gwen.Evans.105@example.nhs.uk
+telephoneNumber: +447701823955
+
+# Record L-0106
+dn: uid=L-0106,ou=patients,o=nhs-test
+uid: L-0106
+status: waiting
+ward: Discharge Lounge
+site: Singleton
+episode: E-1106
+givenName: Rhys
+sn: Thomas
+nhsNumber: 400 839 4141
+dateOfBirth: 1994-11-26
+postalCode: NP20 8CJ
+mail: Rhys.Thomas.106@example.nhs.uk
+telephoneNumber: +447701841326
+
+# Record L-0107
+dn: uid=L-0107,ou=patients,o=nhs-test
+uid: L-0107
+status: transferred
+ward: AE01
+site: GGH
+episode: E-1107
+givenName: Anwen
+sn: Roberts
+nhsNumber: 400 847 3335
+dateOfBirth: 1995-12-27
+postalCode: LL57 9DK
+mail: Anwen.Roberts.107@example.nhs.uk
+telephoneNumber: +447701858697
+
+# Record L-0108
+dn: uid=L-0108,ou=patients,o=nhs-test
+uid: L-0108
+status: home
+ward: HOME
+site: WGH
+episode: E-1108
+givenName: Ioan
+sn: Lewis
+nhsNumber: 400 855 2529
+dateOfBirth: 1996-01-01
+postalCode: SY23 1EL
+mail: Ioan.Lewis.108@example.nhs.uk
+telephoneNumber: +447701876068
+
+# Record L-0109
+dn: uid=L-0109,ou=patients,o=nhs-test
+uid: L-0109
+status: held
+ward: A&E
+site: BGH
+episode: E-1109
+givenName: Catrin
+sn: Hughes
+nhsNumber: 400 863 1712
+dateOfBirth: 1997-02-02
+postalCode: LD1 2FM
+mail: Catrin.Hughes.109@example.nhs.uk
+telephoneNumber: +447701893439
+
+# Record L-0110
+dn: uid=L-0110,ou=patients,o=nhs-test
+uid: L-0110
+status: approved
+ward: Ward 1
+site: UHW
+episode: E-1110
+givenName: Owain
+sn: Morgan
+nhsNumber: 400 871 0906
+dateOfBirth: 1998-03-03
+postalCode: HR3 3GN
+mail: Owain.Morgan.110@example.nhs.uk
+telephoneNumber: +447701910810
+
+# Record L-0111
+dn: uid=L-0111,ou=patients,o=nhs-test
+uid: L-0111
+status: declined
+ward: Ward 2
+site: Morriston
+episode: E-1111
+givenName: Eleri
+sn: Griffiths
+nhsNumber: 400 879 0098
+dateOfBirth: 1999-04-04
+postalCode: NP44 4HO
+mail: Eleri.Griffiths.111@example.nhs.uk
+telephoneNumber: +447701928181
+
+# Record L-0112
+dn: uid=L-0112,ou=patients,o=nhs-test
+uid: L-0112
+status: in_ed
+ward: Ward 3
+site: Singleton
+episode: E-1112
+givenName: Dafydd
+sn: Edwards
+nhsNumber: 400 887 0598
+dateOfBirth: 1944-05-05
+postalCode: CF10 5IP
+mail: Dafydd.Edwards.112@example.nhs.uk
+telephoneNumber: +447701945552
+
+# Record L-0113
+dn: uid=L-0113,ou=patients,o=nhs-test
+uid: L-0113
+status: discharged
+ward: Ward 4
+site: GGH
+episode: E-1113
+givenName: Megan
+sn: Owen
+nhsNumber: 400 894 8473
+dateOfBirth: 1945-06-06
+postalCode: SA1 6JQ
+mail: Megan.Owen.113@example.nhs.uk
+telephoneNumber: +447701962923
+
+# Record L-0114
+dn: uid=L-0114,ou=patients,o=nhs-test
+uid: L-0114
+status: waiting
+ward: Ward 5
+site: WGH
+episode: E-1114
+givenName: Hywel
+sn: Price
+nhsNumber: 400 902 7665
+dateOfBirth: 1946-07-07
+postalCode: NP20 7KR
+mail: Hywel.Price.114@example.nhs.uk
+telephoneNumber: +447701980294
+
+# Record L-0115
+dn: uid=L-0115,ou=patients,o=nhs-test
+uid: L-0115
+status: transferred
+ward: Ward 6
+site: BGH
+episode: E-1115
+givenName: Siân
+sn: Phillips
+nhsNumber: 400 910 6859
+dateOfBirth: 1947-08-08
+postalCode: LL57 8LS
+mail: Siân.Phillips.115@example.nhs.uk
+telephoneNumber: +447701997665
+
+# Record L-0116
+dn: uid=L-0116,ou=patients,o=nhs-test
+uid: L-0116
+status: home
+ward: Ward 7
+site: UHW
+episode: E-1116
+givenName: Gareth
+sn: Powell
+nhsNumber: 400 918 6046
+dateOfBirth: 1948-09-09
+postalCode: SY23 9MT
+mail: Gareth.Powell.116@example.nhs.uk
+telephoneNumber: +447702015036
+
+# Record L-0117
+dn: uid=L-0117,ou=patients,o=nhs-test
+uid: L-0117
+status: held
+ward: MAU
+site: Morriston
+episode: E-1117
+givenName: Lowri
+sn: Jones
+nhsNumber: 400 926 6546
+dateOfBirth: 1949-10-10
+postalCode: LD1 1NU
+mail: Lowri.Jones.117@example.nhs.uk
+telephoneNumber: +447702032407
+
+# Record L-0118
+dn: uid=L-0118,ou=patients,o=nhs-test
+uid: L-0118
+status: approved
+ward: Resus
+site: Singleton
+episode: E-1118
+givenName: Alun
+sn: Williams
+nhsNumber: 400 934 4423
+dateOfBirth: 1950-11-11
+postalCode: HR3 2OV
+mail: Alun.Williams.118@example.nhs.uk
+telephoneNumber: +447702049778
+
+# Record L-0119
+dn: uid=L-0119,ou=patients,o=nhs-test
+uid: L-0119
+status: declined
+ward: OPD
+site: GGH
+episode: E-1119
+givenName: Bethan
+sn: Davies
+nhsNumber: 400 942 3617
+dateOfBirth: 1951-12-12
+postalCode: NP44 3PW
+mail: Bethan.Davies.119@example.nhs.uk
+telephoneNumber: +447702067149
+
+# Record L-0120
+dn: uid=L-0120,ou=patients,o=nhs-test
+uid: L-0120
+status: in_ed
+ward: Discharge Lounge
+site: WGH
+episode: E-1120
+givenName: Gwen
+sn: Evans
+nhsNumber: 400 950 2800
+dateOfBirth: 1952-01-13
+postalCode: CF10 4QX
+mail: Gwen.Evans.120@example.nhs.uk
+telephoneNumber: +447702084520
+
+# Record L-0121
+dn: uid=L-0121,ou=patients,o=nhs-test
+uid: L-0121
+status: discharged
+ward: AE01
+site: BGH
+episode: E-1121
+givenName: Rhys
+sn: Thomas
+nhsNumber: 400 958 1999
+dateOfBirth: 1953-02-14
+postalCode: SA1 5RY
+mail: Rhys.Thomas.121@example.nhs.uk
+telephoneNumber: +447702101891
+
+# Record L-0122
+dn: uid=L-0122,ou=patients,o=nhs-test
+uid: L-0122
+status: waiting
+ward: HOME
+site: UHW
+episode: E-1122
+givenName: Anwen
+sn: Roberts
+nhsNumber: 400 966 1186
+dateOfBirth: 1954-03-15
+postalCode: NP20 6SZ
+mail: Anwen.Roberts.122@example.nhs.uk
+telephoneNumber: +447702119262
+
+# Record L-0123
+dn: uid=L-0123,ou=patients,o=nhs-test
+uid: L-0123
+status: transferred
+ward: A&E
+site: Morriston
+episode: E-1123
+givenName: Ioan
+sn: Lewis
+nhsNumber: 400 974 1686
+dateOfBirth: 1955-04-16
+postalCode: LL57 7TA
+mail: Ioan.Lewis.123@example.nhs.uk
+telephoneNumber: +447702136633
+
+# Record L-0124
+dn: uid=L-0124,ou=patients,o=nhs-test
+uid: L-0124
+status: home
+ward: Ward 1
+site: Singleton
+episode: E-1124
+givenName: Catrin
+sn: Hughes
+nhsNumber: 400 981 9561
+dateOfBirth: 1956-05-17
+postalCode: SY23 8UB
+mail: Catrin.Hughes.124@example.nhs.uk
+telephoneNumber: +447702154004
+
+# Record L-0125
+dn: uid=L-0125,ou=patients,o=nhs-test
+uid: L-0125
+status: held
+ward: Ward 2
+site: GGH
+episode: E-1125
+givenName: Owain
+sn: Morgan
+nhsNumber: 400 989 8755
+dateOfBirth: 1957-06-18
+postalCode: LD1 9VC
+mail: Owain.Morgan.125@example.nhs.uk
+telephoneNumber: +447702171375
+
+# Record L-0126
+dn: uid=L-0126,ou=patients,o=nhs-test
+uid: L-0126
+status: approved
+ward: Ward 3
+site: WGH
+episode: E-1126
+givenName: Eleri
+sn: Griffiths
+nhsNumber: 400 997 7949
+dateOfBirth: 1958-07-19
+postalCode: HR3 1WD
+mail: Eleri.Griffiths.126@example.nhs.uk
+telephoneNumber: +447702188746
+
+# Record L-0127
+dn: uid=L-0127,ou=patients,o=nhs-test
+uid: L-0127
+status: declined
+ward: Ward 4
+site: BGH
+episode: E-1127
+givenName: Dafydd
+sn: Edwards
+nhsNumber: 401 005 7130
+dateOfBirth: 1959-08-20
+postalCode: NP44 2XE
+mail: Dafydd.Edwards.127@example.nhs.uk
+telephoneNumber: +447702206117
+
+# Record L-0128
+dn: uid=L-0128,ou=patients,o=nhs-test
+uid: L-0128
+status: in_ed
+ward: Ward 5
+site: UHW
+episode: E-1128
+givenName: Megan
+sn: Owen
+nhsNumber: 401 013 6324
+dateOfBirth: 1960-09-21
+postalCode: CF10 3YF
+mail: Megan.Owen.128@example.nhs.uk
+telephoneNumber: +447702223488
+
+# Record L-0129
+dn: uid=L-0129,ou=patients,o=nhs-test
+uid: L-0129
+status: discharged
+ward: Ward 6
+site: Morriston
+episode: E-1129
+givenName: Hywel
+sn: Price
+nhsNumber: 401 021 5518
+dateOfBirth: 1961-10-22
+postalCode: SA1 4ZG
+mail: Hywel.Price.129@example.nhs.uk
+telephoneNumber: +447702240859
+
+# Record L-0130
+dn: uid=L-0130,ou=patients,o=nhs-test
+uid: L-0130
+status: waiting
+ward: Ward 7
+site: Singleton
+episode: E-1130
+givenName: Siân
+sn: Phillips
+nhsNumber: 401 029 4701
+dateOfBirth: 1962-11-23
+postalCode: NP20 5AH
+mail: Siân.Phillips.130@example.nhs.uk
+telephoneNumber: +447702258230
+
+# Record L-0131
+dn: uid=L-0131,ou=patients,o=nhs-test
+uid: L-0131
+status: transferred
+ward: MAU
+site: GGH
+episode: E-1131
+givenName: Gareth
+sn: Powell
+nhsNumber: 401 037 5205
+dateOfBirth: 1963-12-24
+postalCode: LL57 6BI
+mail: Gareth.Powell.131@example.nhs.uk
+telephoneNumber: +447702275601
+
+# Record L-0132
+dn: uid=L-0132,ou=patients,o=nhs-test
+uid: L-0132
+status: home
+ward: Resus
+site: WGH
+episode: E-1132
+givenName: Lowri
+sn: Jones
+nhsNumber: 401 045 3087
+dateOfBirth: 1964-01-25
+postalCode: SY23 7CJ
+mail: Lowri.Jones.132@example.nhs.uk
+telephoneNumber: +447702292972
+
+# Record L-0133
+dn: uid=L-0133,ou=patients,o=nhs-test
+uid: L-0133
+status: held
+ward: OPD
+site: BGH
+episode: E-1133
+givenName: Alun
+sn: Williams
+nhsNumber: 401 053 2270
+dateOfBirth: 1965-02-26
+postalCode: LD1 8DK
+mail: Alun.Williams.133@example.nhs.uk
+telephoneNumber: +447702310343
+
+# Record L-0134
+dn: uid=L-0134,ou=patients,o=nhs-test
+uid: L-0134
+status: approved
+ward: Discharge Lounge
+site: UHW
+episode: E-1134
+givenName: Bethan
+sn: Davies
+nhsNumber: 401 061 1464
+dateOfBirth: 1966-03-27
+postalCode: HR3 9EL
+mail: Bethan.Davies.134@example.nhs.uk
+telephoneNumber: +447702327714
+
+# Record L-0135
+dn: uid=L-0135,ou=patients,o=nhs-test
+uid: L-0135
+status: declined
+ward: AE01
+site: Morriston
+episode: E-1135
+givenName: Gwen
+sn: Evans
+nhsNumber: 401 069 0658
+dateOfBirth: 1967-04-01
+postalCode: NP44 1FM
+mail: Gwen.Evans.135@example.nhs.uk
+telephoneNumber: +447702345085
+
+# Record L-0136
+dn: uid=L-0136,ou=patients,o=nhs-test
+uid: L-0136
+status: in_ed
+ward: HOME
+site: Singleton
+episode: E-1136
+givenName: Rhys
+sn: Thomas
+nhsNumber: 401 077 1151
+dateOfBirth: 1968-05-02
+postalCode: CF10 2GN
+mail: Rhys.Thomas.136@example.nhs.uk
+telephoneNumber: +447702362456
+
+# Record L-0137
+dn: uid=L-0137,ou=patients,o=nhs-test
+uid: L-0137
+status: discharged
+ward: A&E
+site: GGH
+episode: E-1137
+givenName: Anwen
+sn: Roberts
+nhsNumber: 401 084 9037
+dateOfBirth: 1969-06-03
+postalCode: SA1 3HO
+mail: Anwen.Roberts.137@example.nhs.uk
+telephoneNumber: +447702379827
+
+# Record L-0138
+dn: uid=L-0138,ou=patients,o=nhs-test
+uid: L-0138
+status: waiting
+ward: Ward 1
+site: WGH
+episode: E-1138
+givenName: Ioan
+sn: Lewis
+nhsNumber: 401 092 8220
+dateOfBirth: 1970-07-04
+postalCode: NP20 4IP
+mail: Ioan.Lewis.138@example.nhs.uk
+telephoneNumber: +447702397198
+
+# Record L-0139
+dn: uid=L-0139,ou=patients,o=nhs-test
+uid: L-0139
+status: transferred
+ward: Ward 2
+site: BGH
+episode: E-1139
+givenName: Catrin
+sn: Hughes
+nhsNumber: 401 100 7412
+dateOfBirth: 1971-08-05
+postalCode: LL57 5JQ
+mail: Catrin.Hughes.139@example.nhs.uk
+telephoneNumber: +447702414569
+
+# Record L-0140
+dn: uid=L-0140,ou=patients,o=nhs-test
+uid: L-0140
+status: home
+ward: Ward 3
+site: UHW
+episode: E-1140
+givenName: Owain
+sn: Morgan
+nhsNumber: 401 108 6606
+dateOfBirth: 1972-09-06
+postalCode: SY23 6KR
+mail: Owain.Morgan.140@example.nhs.uk
+telephoneNumber: +447702431940
+
+# Record L-0141
+dn: uid=L-0141,ou=patients,o=nhs-test
+uid: L-0141
+status: held
+ward: Ward 4
+site: Morriston
+episode: E-1141
+givenName: Eleri
+sn: Griffiths
+nhsNumber: 401 116 5794
+dateOfBirth: 1973-10-07
+postalCode: LD1 7LS
+mail: Eleri.Griffiths.141@example.nhs.uk
+telephoneNumber: +447702449311
+
+# Record L-0142
+dn: uid=L-0142,ou=patients,o=nhs-test
+uid: L-0142
+status: approved
+ward: Ward 5
+site: Singleton
+episode: E-1142
+givenName: Dafydd
+sn: Edwards
+nhsNumber: 401 124 4988
+dateOfBirth: 1974-11-08
+postalCode: HR3 8MT
+mail: Dafydd.Edwards.142@example.nhs.uk
+telephoneNumber: +447702466682
+
+# Record L-0143
+dn: uid=L-0143,ou=patients,o=nhs-test
+uid: L-0143
+status: declined
+ward: Ward 6
+site: GGH
+episode: E-1143
+givenName: Megan
+sn: Owen
+nhsNumber: 401 132 4175
+dateOfBirth: 1975-12-09
+postalCode: NP44 9NU
+mail: Megan.Owen.143@example.nhs.uk
+telephoneNumber: +447702484053
+
+# Record L-0144
+dn: uid=L-0144,ou=patients,o=nhs-test
+uid: L-0144
+status: in_ed
+ward: Ward 7
+site: WGH
+episode: E-1144
+givenName: Hywel
+sn: Price
+nhsNumber: 401 140 3369
+dateOfBirth: 1976-01-10
+postalCode: CF10 1OV
+mail: Hywel.Price.144@example.nhs.uk
+telephoneNumber: +447702501424
+
+# Record L-0145
+dn: uid=L-0145,ou=patients,o=nhs-test
+uid: L-0145
+status: discharged
+ward: MAU
+site: BGH
+episode: E-1145
+givenName: Siân
+sn: Phillips
+nhsNumber: 401 148 2552
+dateOfBirth: 1977-02-11
+postalCode: SA1 2PW
+mail: Siân.Phillips.145@example.nhs.uk
+telephoneNumber: +447702518795
+
+# Record L-0146
+dn: uid=L-0146,ou=patients,o=nhs-test
+uid: L-0146
+status: waiting
+ward: Resus
+site: UHW
+episode: E-1146
+givenName: Gareth
+sn: Powell
+nhsNumber: 401 156 1746
+dateOfBirth: 1978-03-12
+postalCode: NP20 3QX
+mail: Gareth.Powell.146@example.nhs.uk
+telephoneNumber: +447702536166
+
+# Record L-0147
+dn: uid=L-0147,ou=patients,o=nhs-test
+uid: L-0147
+status: transferred
+ward: OPD
+site: Morriston
+episode: E-1147
+givenName: Lowri
+sn: Jones
+nhsNumber: 401 164 3556
+dateOfBirth: 1979-04-13
+postalCode: LL57 4RY
+mail: Lowri.Jones.147@example.nhs.uk
+telephoneNumber: +447702553537
+
+# Record L-0148
+dn: uid=L-0148,ou=patients,o=nhs-test
+uid: L-0148
+status: home
+ward: Discharge Lounge
+site: Singleton
+episode: E-1148
+givenName: Alun
+sn: Williams
+nhsNumber: 401 172 0127
+dateOfBirth: 1980-05-14
+postalCode: SY23 5SZ
+mail: Alun.Williams.148@example.nhs.uk
+telephoneNumber: +447702570908
+
+# Record L-0149
+dn: uid=L-0149,ou=patients,o=nhs-test
+uid: L-0149
+status: held
+ward: AE01
+site: GGH
+episode: E-1149
+givenName: Bethan
+sn: Davies
+nhsNumber: 401 179 9319
+dateOfBirth: 1981-06-15
+postalCode: LD1 6TA
+mail: Bethan.Davies.149@example.nhs.uk
+telephoneNumber: +447702588279
+
+# Record L-0150
+dn: uid=L-0150,ou=patients,o=nhs-test
+uid: L-0150
+status: approved
+ward: HOME
+site: WGH
+episode: E-1150
+givenName: Gwen
+sn: Evans
+nhsNumber: 401 187 8502
+dateOfBirth: 1982-07-16
+postalCode: HR3 7UB
+mail: Gwen.Evans.150@example.nhs.uk
+telephoneNumber: +447702605650

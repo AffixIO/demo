@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-08-12T12:29:14.197Z",
+  "record_counts": {
+    "default": 150,
+    "large_xml": 600
+  },
+  "stores": [
+    {
+      "kind": "json",
+      "path": "modern/patients.json",
+      "sample_id": "P-0008",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "key_value",
+      "path": "modern/key-value.json",
+      "sample_id": "P-0008",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "mongo",
+      "path": "modern/mongo-patients.json",
+      "sample_id": "M-0008",
+      "idField": "id",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "redis_export",
+      "path": "modern/redis-export.txt",
+      "sample_id": "R-0008",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "csv",
+      "path": "legacy/patients.csv",
+      "sample_id": "C-0008",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "tsv",
+      "path": "legacy/patients.tsv",
+      "sample_id": "T-0008",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "pipe",
+      "path": "legacy/patients.pipe",
+      "sample_id": "PIPE-0008",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "semicolon",
+      "path": "legacy/patients.scsv",
+      "sample_id": "S-0008",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "fixed_width",
+      "path": "legacy/patients.fw",
+      "sample_id": "FW-0008",
+      "fixedFields": [
+        {
+          "name": "id",
+          "start": 0,
+          "length": 8
+        },
+        {
+          "name": "status",
+          "start": 8,
+          "length": 8
+        },
+        {
+          "name": "ward",
+          "start": 16,
+          "length": 4
+        },
+        {
+          "name": "site",
+          "start": 20,
+          "length": 4
+        }
+      ],
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "dbf",
+      "path": "legacy/patients.dbf",
+      "sample_id": "D-0008",
+      "idField": "ID",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "xml",
+      "path": "legacy/patients.xml",
+      "sample_id": "X-0008",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "xml",
+      "path": "patients-large.xml",
+      "sample_id": "XL-0008",
+      "label": "large_xml",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "ldif",
+      "path": "legacy/patients.ldif",
+      "sample_id": "L-0008",
+      "idField": "uid",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "ini",
+      "path": "legacy/patients.ini",
+      "sample_id": "I-0008",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "sql_script",
+      "path": "sql/patients.sql",
+      "sample_id": "SQL-0008",
+      "sample_required": "in_ed"
+    },
+    {
+      "kind": "oracle",
+      "path": "sql/patients.sql",
+      "table": "PAS_EPISODE",
+      "idColumn": "EPISODE_ID",
+      "sample_id": "ORA-001",
+      "sample_required": "in_ed"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules/
+output/
+.affix-light/
+*.log
+.env
+.env.*
+.DS_Store
